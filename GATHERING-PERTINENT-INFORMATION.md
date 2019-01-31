@@ -192,7 +192,8 @@ WiFi has become an integral part of our lives today and the number of devices th
 
 1. Micro-controller – It acts as the brain of the robot and controls operation of the motors
 2. ESP8266 WiFi Module – It will be embedded in the robot & will be used to establish connection between the micro controller and the embedded system
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/ESP-01.jpg/300px-ESP-01.jpg)
+![](https://www.electronicwings.com/public/images/user_images/images/Sensor%20%26%20Modules/ESP8266/esp8266.jpg)
+
 3. DC Motors – It will be used to operate the robotic vehicle based on the output from the micro-controller
 
 
