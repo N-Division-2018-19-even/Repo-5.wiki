@@ -145,6 +145,16 @@ To build this Smart Irrigation Project you will need 3 major components,
 2. Bluetooth Module – It will be embedded in the robot & will be used to establish a communication channel between the robot and user.
 3. DC Motors – It will be used to operate the robotic vehicle based on the output from the microcontroller.
 
+5. **Sensor Guided Robotics Project:**
+Sensors are one of the major components that is used extensively in robotics projects. By doing this project you can understand about the integration, calibration and testing of sensors. Here you can use IR sensors to detect the obstacles and program the robot to follow or avoid it. IR sensors can sense the Infra-red rays that will be emitted from obstacles and use that to send signals to the micro-controller.
+
+You need 3 major components to build this project,
+
+1. Microcontroller – It acts as the brain of the robot and controls operation of the motors
+2. IR sensors – It will be embedded in the robot & will be used to detect the objects in the path and send signals to the micro-controller
+3. DC Motors – It will be used to operate the robotic vehicle based on the output from the microcontroller
+
+
 
 
 
