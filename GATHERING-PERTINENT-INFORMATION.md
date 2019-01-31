@@ -148,6 +148,8 @@ To build a Gesture based Robotics Project you need 3 major components,
 
 Mobile robotics uses the DTMF or Dual Tone Multiple Frequency to control the robot movements. DTMF is simply the tone that you can hear when you dial the numbers in your mobile phone. Each number in the dialer will be assigned with a unique frequency and we can use that to control the robot’s movement. By building this project you will learn the concepts behind the DTMF technology, working of microcontrollers and their programming.
 
+![](![](https://image.ibb.co/eSX3F7/bluetooth_robotics_project.jpg))
+
 3 major components are required to build the mobile robotics project,
 
 1. Microcontroller – It acts as the brain of the robot and controls the voltage given to the motors
@@ -169,7 +171,8 @@ To build this Smart Irrigation Project you will need 3 major components,
 4. **Sensor Guided Robotics Project:**
 Sensors are one of the major components that is used extensively in robotics projects. By doing this project you can understand about the integration, calibration and testing of sensors. Here you can use IR sensors to detect the obstacles and program the robot to follow or avoid it. IR sensors can sense the Infra-red rays that will be emitted from obstacles and use that to send signals to the micro-controller.
 
-![sb](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiW0MbC45jgAhWbbisKHcVJA9EQjRx6BAgBEAU&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DhjHfakOO8Ro&psig=AOvVaw2aTb4b3j00Gl9qaE5K67UF&ust=1549049929149556)
+![Robot using ultrasonic sensor](https://5.imimg.com/data5/GC/MP/MY-6366772/be60144-arduino-based-robotic-kits-500x500.jpg))
+
 
 You need 3 major components to build this project,
 
@@ -180,6 +183,8 @@ You need 3 major components to build this project,
 
 5. **WiFi controlled Robotics Project:**
 WiFi has become an integral part of our lives today and the number of devices that are connected to the Internet keeps on increasing because of the advancements in this technology. This project will help you to understand the integration of the Internet and embedded technology. By doing this project you will a robot that can be operated remotely via a computer/ website using WiFi as the mode of communication. A WiFi module should be used to establish a connection between the robot and the user.
+
+![](https://i.ytimg.com/vi/3e4sASuxNYU/maxresdefault.jpg)
 
 ###3 Major components are needed to build WiFi controlled Robotics Project,
 
