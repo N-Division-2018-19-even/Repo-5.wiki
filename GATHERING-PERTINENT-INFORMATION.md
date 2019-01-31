@@ -109,6 +109,22 @@ The Pan Tilt Bracket from Syrp allows you to create dynamic 2-axis and 3-axis ti
 By using the push buttons of transmitter, we can send commands to the receiver for controlling the movement of the wireless robotic vehicle. The receiver and two motors used for movement of robot are interfaced to the microcontroller of the robotic vehicle.
 ![button](https://user-images.githubusercontent.com/46950879/52079891-95464300-25bc-11e9-952f-801aba3e4760.PNG)
 
+## 5.Regular RC wheels
+These will be used by the robot for its mobility.They give the grip for the device to move around easily.
+
+
+![](https://images-na.ssl-images-amazon.com/images/I/61QsH4-%2BziL._SX425_.jpg)
+
+## 6.Glove
+Various sensor technologies are used to capture physical data such as bending of fingers. Often a motion tracker, such as a magnetic tracking device or inertial tracking device, is attached to capture the global position/rotation data of the glove. These movements are then interpreted by the software that accompanies the glove, so any one movement can mean any number of things. Gestures can then be categorized into useful information, such as to recognize sign language or other symbolic functions.
+Expensive high-end wired gloves can also provide haptic feedback, which is a simulation of the sense of touch. This allows a wired glove to also be used as an output device. Traditionally, wired gloves have only been available at a huge cost, with the finger bend sensors and the tracking device having to be bought separately.
+
+
+![](https://s3-us-west-2.amazonaws.com/uw-s3-cdn/wp-content/uploads/sites/6/2016/04/04154728/SignAloud-gloves.jpg)
+
+
+ 
+
 ## Direct solutions available for the need statement:
 
 1. **Gesture based Robotics:**
