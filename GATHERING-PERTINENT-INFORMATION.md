@@ -30,7 +30,7 @@ The project is based on wireless communication, where the data from the hand ges
 7. Autonomous robot 
 
 
-## components and sub-components required:
+## Components and sub-components required:
 Sl No| Electrical components |Mechanical components
 -|-|-
 1.| Arduino UNO | Acrylic sheets
