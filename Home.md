@@ -23,6 +23,6 @@ Observation and from Lit.Survey|Requirements
 1.Based on the weight of the bot required by the client |The bot should not weigh more than 5 kg. 
 2.Based on the dimensions of the bot | The dimensions of the bot must be 30cm*20cm*30cm
 3.Based on the cost of competing products in the market |The bot must cost between Rs.4000 to Rs.5000
-4.People have the tendency to take the attractive and colorful things | The bot must be good looking
-
+4.People have tendency to buy the attractive and affordable goods | The bot must be good looking
+5.Based on the indications given by the bot to the client | The bot should notify the completion of job, number of nuts/bolts fixed and that the battery is low 
 
