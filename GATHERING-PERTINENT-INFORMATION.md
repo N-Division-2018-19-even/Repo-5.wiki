@@ -11,7 +11,9 @@ Instead of using a remote control with buttons or a joystick, the gestures of th
 
 The project is based on wireless communication, where the data from the hand gestures is
  transmitted to the robot over RF link (RF Transmitter – Receiver pair).
-![screenshot 11](https://user-images.githubusercontent.com/46950879/52062642-e0e5f600-2596-11e9-9a01-52ea94e9213f.png)
+
+https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwjItcOSypjgAhVKsY8KHaieBY4QjRx6BAgBEAU&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D7E1snKNQlEo&psig=AOvVaw2uKWVT3Czr6QqFBCl5e6aM&ust=1549043300733442
+
 ## Material description                      
 
 ## 1.Arduino UNO:                                                    
