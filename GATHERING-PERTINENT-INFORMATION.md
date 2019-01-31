@@ -165,7 +165,8 @@ To build this Smart Irrigation Project you will need 3 major components,
 
 4. **Sensor Guided Robotics Project:**
 Sensors are one of the major components that is used extensively in robotics projects. By doing this project you can understand about the integration, calibration and testing of sensors. Here you can use IR sensors to detect the obstacles and program the robot to follow or avoid it. IR sensors can sense the Infra-red rays that will be emitted from obstacles and use that to send signals to the micro-controller.
-![jb](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjnp-vy4pjgAhVEJHIKHQv1AwUQjRx6BAgBEAU&url=https%3A%2F%2Fwww.skyfilabs.com%2Fproject-ideas%2Flatest-projects-based-on-ultrasonic-sensor&psig=AOvVaw2aTb4b3j00Gl9qaE5K67UF&ust=1549049929149556)
+
+![sb](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiW0MbC45jgAhWbbisKHcVJA9EQjRx6BAgBEAU&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DhjHfakOO8Ro&psig=AOvVaw2aTb4b3j00Gl9qaE5K67UF&ust=1549049929149556)
 
 You need 3 major components to build this project,
 
