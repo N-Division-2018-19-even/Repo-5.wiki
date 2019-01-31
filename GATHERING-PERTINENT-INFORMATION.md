@@ -30,5 +30,11 @@ A jump wire (also known as jumper wire, or jumper) is an electrical wire, or gro
 
 ![jumping wire](https://user-images.githubusercontent.com/46950879/52070773-99b43100-25a7-11e9-8f47-0f97270893aa.PNG)
 
+## 3.Relay module:
+The DFRobot Single Relay blocks the number of electronic modules. It can be used in interactive projects. This relay shield uses Omron G5LA high-quality relay. It can also be used to control the lighting, electrical and other equipments. The modular design makes it easy to expand with the Arduino board (not included). The Relay output state by a light-emitting diode. It can be controlled through the digital IO port, such as solenoid valves, lamps, motors and other high current or high voltage devices.
+
+
+![image](https://user-images.githubusercontent.com/46950879/52071628-670b3800-25a9-11e9-8709-dc662ee96425.png)
+
 
 
