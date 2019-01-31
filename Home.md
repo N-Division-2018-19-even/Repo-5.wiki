@@ -7,7 +7,7 @@ Questions|Answers|Category
 3.Who all can use the robot?|Skilled people can use it |Objective
 4.What features do you expect?|it should be able to fit different sizes of nuts as per the requirements |Objective
 5.How much should it weigh?|Robot should weigh around 4kg |Constraints
-6.What can be the size of the robot?|dimensions of the robot should be 30cm*20cm*30cm |Constraints
+6.What should be the size of the robot?|dimensions of the robot should be 30cmX20cmX30cm |Constraints
 7.What should be the range between the user and robot?|range should be around 1 meter |Constraints
 8.What should be the electric supply to be given to the robot?|electric supply must be both AC and DC |Function
 9.What must be the shape of robot?|Robot can be of any shape|Constraints
