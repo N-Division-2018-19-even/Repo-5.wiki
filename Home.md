@@ -11,7 +11,6 @@ Questions|Answers|Category
 7.What should be the range between the user and robot?|range should be around 1 meter |Constraints
 8.What should be the electric supply to be given to the robot?|electric supply must be both AC and DC |Function
 9.What must be the shape of robot?|Robot can be of any shape|Constraints
-
 10.What must be the materials used to build the robot?|No particular material as such but the bot should be strong and rugged. |Constraints
 11.How should the robot interact with the user?|it should work by sensing the gestures given by the user |Function
 12.Do you want the robot to be stationary or moving around?|The robot should be free to move around |Function
