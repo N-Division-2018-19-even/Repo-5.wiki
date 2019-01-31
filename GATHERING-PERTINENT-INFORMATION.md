@@ -210,8 +210,7 @@ character‖, ACM Transactions on Graphics, vol. 27, no. 5,
 Gesture Recognition Using a Color Glove‖, 16th 
 international conference on Image analysis and processing: 
 Part I (ICIAP), pp. 365-373, 2011
- 16.
-C. Helen, H. Brian, and B. Richard, ―Sign language 
+ 16. C. Helen, H. Brian, and B. Richard, ―Sign language 
 recognition,‖ in Visual Analysis of Humans. London, U.K.: 
 Springer-Verlag, 2011, pp. 539–562. 
 
