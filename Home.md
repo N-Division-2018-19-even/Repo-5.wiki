@@ -33,3 +33,11 @@ Safety|***|0|0|1|1
 Cost|1|***|1|1|3
 Efficiency|1|0|***|1|2
 User friendly| 0|0|0|***|0
+
+## List of objectives
+1. The bot must be rugged.
+2. The bot must be affordable.
+3. The bot must be user friendly.
+4. The bot must be efficient.
+5. The bot should be portable.
+6. The bot should be 
