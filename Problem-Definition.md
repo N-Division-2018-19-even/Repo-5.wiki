@@ -1,9 +1,10 @@
 # **PROBLEM DEFINITION**
 ## Case study
-   1.Need statement:Gesture based robotics
-   2.Designers:
-   3.Clients: Prof.Raghuraja
-   4.Users:Skilled labours
+   1.Need statement:Gesture based robotics        
+   2.Designers:           
+   3.Clients: Prof.Raghuraja         
+   4.Users:Skilled labours             
+
 ## Questions and Answers
 Questions|Answers|Category
 -|-|-
