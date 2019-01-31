@@ -193,6 +193,8 @@ WiFi has become an integral part of our lives today and the number of devices th
  5. https://youtu.be/Pnt2NY5J5Nk
  6. https://youtu.be/4oC9LkgmDWc
  7. https://www.pantechsolutions.net/blog/list-of-equipments-needed-for-setting-up-gesture-recognition-lab/amp/
-
-
-
+ 8. 
+https://youtu.be/HFTlbwrAq-g
+ 9. https://youtu.be/W0yWIYlUgyE
+ 10. https://www.pantechsolutions.net/blog/top-10-gesture-recognition-projects/amp/
+ 11. https://www.skyfilabs.com/workshops/gesture-based-robotics
