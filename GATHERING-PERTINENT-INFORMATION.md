@@ -200,3 +200,10 @@ WiFi has become an integral part of our lives today and the number of devices th
  9. https://youtu.be/W0yWIYlUgyE
  10. https://www.pantechsolutions.net/blog/top-10-gesture-recognition-projects/amp/
  11. https://www.skyfilabs.com/workshops/gesture-based-robotics
+ 12. http://www.engineersgarage.com/contribution/accelero meter-based-hand-gesture-controlled-robot
+ 13. http://www.robotplatform.com/howto/L293/motor_driver_1.html]
+
+
+
+
+
