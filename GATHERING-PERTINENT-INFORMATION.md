@@ -148,7 +148,7 @@ To build a Gesture based Robotics Project you need 3 major components,
 
 Mobile robotics uses the DTMF or Dual Tone Multiple Frequency to control the robot movements. DTMF is simply the tone that you can hear when you dial the numbers in your mobile phone. Each number in the dialer will be assigned with a unique frequency and we can use that to control the robot’s movement. By building this project you will learn the concepts behind the DTMF technology, working of microcontrollers and their programming.
 
-![](https://image.ibb.co/eSX3F7/bluetooth_robotics_project.jpg)
+![bb](https://assets.skyfilabs.com/images/mobile_robotics_project_for_engineering_students.jpg)
 
 3 major components are required to build the mobile robotics project,
 
@@ -160,7 +160,7 @@ Mobile robotics uses the DTMF or Dual Tone Multiple Frequency to control the rob
 Bluetooth Robotics Project for Engineering Students
 Bluetooth controlled robotics involves the operation of robots in accordance with the signals sent from a smart phone using an Android Application and Bluetooth communication. Bluetooth communication will be used to establish a connection between the user and the system where a microcontroller will be used to process the signals. These kinds of robots have its applications varying from operating a remote vehicle to carrying out unmanned missions.
 
-![bb](https://assets.skyfilabs.com/images/mobile_robotics_project_for_engineering_students.jpg)
+![](https://image.ibb.co/eSX3F7/bluetooth_robotics_project.jpg)
 
 To build this Smart Irrigation Project you will need 3 major components,
 
