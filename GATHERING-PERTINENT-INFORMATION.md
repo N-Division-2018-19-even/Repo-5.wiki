@@ -44,19 +44,20 @@ DC motor[[4]](https://user-images.githubusercontent.com/46950879/52071806-c10bfd
                   
 ![image](https://user-images.githubusercontent.com/46950879/52071806-c10bfd80-25a9-11e9-9715-0966c8674cb4.png)
 
-## 4.Bluetooth module:
+## 5.Bluetooth module:
 HC‐05 module is an easy to use Bluetooth SPP (Serial Port Protocol) module,designed for transparent wireless serial connection setup. The HC-05 Bluetooth Module can be used in a Master or Slave configuration, making it a great solution for wireless communication. This serial port bluetooth module is fully qualified Bluetooth V2.0+EDR (Enhanced Data Rate) 3Mbps Modulation with complete 2.4GHz radio transceiver and base band. It uses CSR Bluecore 04‐External single chip bluetooth system with CMOS technology and with AFH (Adaptive Frequency Hopping Feature). The Bluetooth module HC-05 is a MASTER/SLAVE module.By default the factory setting is SLAVE. The Role of the module (Master or Slave) can be configured only by AT COMMANDS. The slave modules cannot initiate a connection to another Bluetooth device, but can accept connections. Master module can initiate a connection to other devices. The user can use it simply for a serial port replacement to establish connection between MCU and GPS, PC to your embedded project, etc.
 
 Bluetooth module[[5]](https://user-images.githubusercontent.com/46950879/52073248-1564ac80-25ad-11e9-8cdb-848c71ddf428.png)
 ![image](https://user-images.githubusercontent.com/46950879/52073248-1564ac80-25ad-11e9-8cdb-848c71ddf428.png)
 
-## 5.Acrylic sheet:
+## 6.Acrylic sheet:
 Cast acrylic sheet is a material with unique physical properties and performance characteristics. It weighs half as much as the finest optical glass, yet is equal to it in clarity and is up to 17 times more impact resistant. Cast acrylic sheet is made in over 250 colors, in thicknesses from .030" to 4.25' and can transmit ultraviolet light or filter it out, as required. Aircraft manufacturers use Cast Acrylic sheet in jets and helicopters. Because of its light and energy transmission properties architects find Cast acrylic sheet ideal for skylights, sun screens, fascia panels and dome structures. Expansion and Contraction: Cast acrylic sheet responds to temperature changes by expanding or contracting at a far greater rate than glass Flexibility: Cast acrylic sheet is much more flexible than glass or many other building materials. When using large sheets for windows, it is important that rabbets or channels be deep enough to provide support against high winds.                                          
 
 Arcylic sheet[[6]](https://user-images.githubusercontent.com/46950879/52073412-73918f80-25ad-11e9-8c0e-b5815c05c234.png)
 
 ![image](https://user-images.githubusercontent.com/46950879/52073412-73918f80-25ad-11e9-8c0e-b5815c05c234.png)
-## 6.Accelerometer:
+
+## 7.Accelerometer:
 An accelerometer measures proper acceleration, which is the acceleration it experiences relative to freefall and is the acceleration felt by people and objects. Put another way, at any point in spacetime the equivalence principle guarantees the existence of a local inertial frame, and an accelerometer measures the acceleration relative to that frame. Such accelerations are popularly denoted g-force; i.e., in comparison to standard gravity.
 
 An accelerometer at rest relative to the Earth's surface will indicate approximately 1 g upwards, because any point on the Earth's surface is accelerating upwards relative to the local inertial frame (the frame of a freely falling object near the surface). To obtain the acceleration due to motion with respect to the Earth, this "gravity offset" must be subtracted and corrections made for effects caused by the Earth's rotation relative to the inertial frame.
