@@ -44,6 +44,12 @@ DC motor[[4]](https://user-images.githubusercontent.com/46950879/52071806-c10bfd
                   
 ![image](https://user-images.githubusercontent.com/46950879/52071806-c10bfd80-25a9-11e9-9715-0966c8674cb4.png)
 
+## 4.Bluetooth module:
+HC‐05 module is an easy to use Bluetooth SPP (Serial Port Protocol) module,designed for transparent wireless serial connection setup. The HC-05 Bluetooth Module can be used in a Master or Slave configuration, making it a great solution for wireless communication. This serial port bluetooth module is fully qualified Bluetooth V2.0+EDR (Enhanced Data Rate) 3Mbps Modulation with complete 2.4GHz radio transceiver and base band. It uses CSR Bluecore 04‐External single chip bluetooth system with CMOS technology and with AFH (Adaptive Frequency Hopping Feature). The Bluetooth module HC-05 is a MASTER/SLAVE module.By default the factory setting is SLAVE. The Role of the module (Master or Slave) can be configured only by AT COMMANDS. The slave modules cannot initiate a connection to another Bluetooth device, but can accept connections. Master module can initiate a connection to other devices. The user can use it simply for a serial port replacement to establish connection between MCU and GPS, PC to your embedded project, etc.
+
+Bluetooth module[[5]](https://user-images.githubusercontent.com/46950879/52073248-1564ac80-25ad-11e9-8cdb-848c71ddf428.png)
+![image](https://user-images.githubusercontent.com/46950879/52073248-1564ac80-25ad-11e9-8cdb-848c71ddf428.png)
+
 
 
 ## Existing solutions for the problem
