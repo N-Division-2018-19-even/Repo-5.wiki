@@ -42,7 +42,7 @@ A geared DC Motor has a gear assembly attached to the motor. The speed of motor 
 
 DC motor[[4]](https://user-images.githubusercontent.com/46950879/52071806-c10bfd80-25a9-11e9-9715-0966c8674cb4.png)
                   
-DC generator motor[[4]]![image](https://user-images.githubusercontent.com/46950879/52071806-c10bfd80-25a9-11e9-9715-0966c8674cb4.png)
+![image](https://user-images.githubusercontent.com/46950879/52071806-c10bfd80-25a9-11e9-9715-0966c8674cb4.png)
 
 
 
