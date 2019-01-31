@@ -96,7 +96,9 @@ Cast acrylic sheet is a material with unique physical properties and performance
 Arcylic sheet[[6]](https://user-images.githubusercontent.com/46950879/52073412-73918f80-25ad-11e9-8c0e-b5815c05c234.png)
 
 ![image](https://user-images.githubusercontent.com/46950879/52073412-73918f80-25ad-11e9-8c0e-b5815c05c234.png)
- 
+ ## 2.Robotic claw:
+![robotic claw](https://user-images.githubusercontent.com/46950879/52078948-8068b000-25ba-11e9-80fc-0cb67620d99a.PNG)
+
 ## Direct solutions available for the need statement:
 
 1. **Gesture based Robotics:**
