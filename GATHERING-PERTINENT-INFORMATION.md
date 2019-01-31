@@ -12,6 +12,8 @@ Instead of using a remote control with buttons or a joystick, the gestures of th
 The project is based on wireless communication, where the data from the hand gestures is
  transmitted to the robot over RF link (RF Transmitter – Receiver pair).
 
+![robotic arm](https://howtomechatronics.com/wp-content/uploads/2018/09/Arduino-Robot-Arm-3D-Model.jpg)
+
 ## components and sub-components required:
 Sl No| Electrical components |Mechanical components
 -|-|-
