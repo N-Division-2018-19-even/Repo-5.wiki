@@ -87,7 +87,15 @@ Accelerometer[[7]](https://user-images.githubusercontent.com/46950879/52073868-9
 ![accelerometer](https://user-images.githubusercontent.com/46950879/52073868-93758300-25ae-11e9-82c8-0cfdde042286.PNG)
 
 ## 7.Sensors:
-In the industrial and automation world, machines need sensors to provide them with the required information to execute a proper operation. A lot of sensors can be added to different robots to increase their adaptability. We see a lot of collaborative robots having integrated force torque sensors and cameras in order to have a better perspective on their operations and also to provide the safest workspace. This made us think it would be a good thing to enumerate the different sensors that can be integrated into a robotic cell. 
+In the industrial and automation world, machines need sensors to provide them with the required information to execute a proper operation. A lot of sensors can be added to different robots to increase their adaptability. We see a lot of collaborative robots having integrated force torque sensors and cameras in order to have a better perspective on their operations and also to provide the safest workspace. This made us think it would be a good thing to enumerate the different sensors that can be integrated into a robotic cell. Flex sensors and contact sensors can be used in the robot.
+### Flex Sensors:
+Flex sensors are analog resistors. These resistors work as 
+variable analog voltage divider. Inside the flex sensor are 
+carbon resistive elements with thin flexible substrate. 
+More carbon means less resistance. When the substrate is 
+bent the sensor produces resistance output relative to the 
+bend radius. The flex sensor achieves great form-factor 
+on a thin flexible substrate. 
 
 ## Mechanism of Mechanical components
 ## 1.Acrylic sheet:
