@@ -8,12 +8,12 @@ Questions|Answers|Category
 4.What features do you expect?|it should be able to fit different sizes of nuts as per the requirements |Objective
 5.How much should it weigh?|Robot should weigh around 4kg |Constraints
 6.What can be the size of the robot?|dimensions of the robot should be 30cm*20cm*30cm |Constraints
-7.How should the robot interact with the user?|it should work by sensing the gestures given by the user |Function
-8.What should be the range between the user and robot?|range should be around 1 meter |Constraints
-9.Do you want the robot to be stationary or moving around?|The robot should be free to move around |Function
-10.What should be the electric supply to be given to the robot?|electric supply must be both AC and DC |Constraints
-11.What must be the shape of robot?|Robot can be of any shape|Constraints
-12.What must be the materials used to build the robot?|No particular material as such but the bot should be strong and rugged. |Constraints
+7.What should be the range between the user and robot?|range should be around 1 meter |Constraints
+8.What should be the electric supply to be given to the robot?|electric supply must be both AC and DC |Constraints
+9.What must be the shape of robot?|Robot can be of any shape|Constraints
+10.What must be the materials used to build the robot?|No particular material as such but the bot should be strong and rugged. |Constraints
+11.How should the robot interact with the user?|it should work by sensing the gestures given by the user |Function
+12.Do you want the robot to be stationary or moving around?|The robot should be free to move around |Function
 13.What more do u want the bot to do?|1) The bot should notify the completion of assigned work. 2) The bot should indicate low charge. 3) The bot should indicate after fixing 10 nuts/bolts.| Function                           
 14.How should the bot notify these functions?|It should give an optical indication.|Function
 
