@@ -11,7 +11,17 @@ Instead of using a remote control with buttons or a joystick, the gestures of th
 
 The project is based on wireless communication, where the data from the hand gestures is
  transmitted to the robot over RF link (RF Transmitter – Receiver pair).
-
-
-
 ![screenshot 11](https://user-images.githubusercontent.com/46950879/52062642-e0e5f600-2596-11e9-9a01-52ea94e9213f.png)
+## Material description                      
+
+1.L293D Motor Driver IC                       
+2.HT-12D Decoder IC                         
+3.434 MHz RF Receiver                      
+4.33KΩ Resistor                          
+5.330Ω Resistor                        
+6.LED                                     
+7.4 Geared Motors with Wheels                        
+8.Robot Chassis                                        
+
+
+
