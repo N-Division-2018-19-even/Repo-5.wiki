@@ -11,7 +11,6 @@ Instead of using a remote control with buttons or a joystick, the gestures of th
 
 The project is based on wireless communication, where the data from the hand gestures is
  transmitted to the robot over RF link (RF Transmitter – Receiver pair).
-https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjn18yIy5jgAhUeiXAKHXu4BdIQjRx6BAgBEAU&url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2FDIY-4dof-Acrylic-robot-arm-robotic-claw-arduino-kit-sg90s-economy-with-adapter-potentiometer-control-learning%2F32886932545.html&psig=AOvVaw2uKWVT3Czr6QqFBCl5e6aM&ust=1549043300733442
 
 ## Material description                      
 
