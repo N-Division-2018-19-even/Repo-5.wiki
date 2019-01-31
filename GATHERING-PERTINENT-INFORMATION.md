@@ -17,11 +17,11 @@ Sl No| Electrical components |Mechanical components
 -|-|-
 1.| Arduino UNO | Acrylic sheets
 2.| Jumping wires | Robotic claw
-3. | Relay module | Tilt bracket
-4. | DC geared motor | Buttons
-5. | Bluetooth module | Glove
-6. | Accelerometer | Regular RC wheels
-7. | Sensors 
+3.| Relay module | Tilt bracket
+4.| DC geared motor | Buttons
+5.| Bluetooth module | Glove
+6.| Accelerometer | Regular RC wheels
+7.| Sensors 
 
 ## Material description                      
 
