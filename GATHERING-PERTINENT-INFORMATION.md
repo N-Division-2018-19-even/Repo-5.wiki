@@ -50,6 +50,11 @@ HC‐05 module is an easy to use Bluetooth SPP (Serial Port Protocol) module,des
 Bluetooth module[[5]](https://user-images.githubusercontent.com/46950879/52073248-1564ac80-25ad-11e9-8cdb-848c71ddf428.png)
 ![image](https://user-images.githubusercontent.com/46950879/52073248-1564ac80-25ad-11e9-8cdb-848c71ddf428.png)
 
+## Acrylic sheet:
+Cast acrylic sheet is a material with unique physical properties and performance characteristics. It weighs half as much as the finest optical glass, yet is equal to it in clarity and is up to 17 times more impact resistant. Cast acrylic sheet is made in over 250 colors, in thicknesses from .030" to 4.25' and can transmit ultraviolet light or filter it out, as required. Aircraft manufacturers use Cast Acrylic sheet in jets and helicopters. Because of its light and energy transmission properties architects find Cast acrylic sheet ideal for skylights, sun screens, fascia panels and dome structures. Expansion and Contraction: Cast acrylic sheet responds to temperature changes by expanding or contracting at a far greater rate than glass Flexibility: Cast acrylic sheet is much more flexible than glass or many other building materials. When using large sheets for windows, it is important that rabbets or channels be deep enough to provide support against high winds.
+
+Arcylic sheet[[6]](https://user-images.githubusercontent.com/46950879/52073412-73918f80-25ad-11e9-8c0e-b5815c05c234.png)
+![image](https://user-images.githubusercontent.com/46950879/52073412-73918f80-25ad-11e9-8c0e-b5815c05c234.png)
 
 
 ## Existing solutions for the problem
