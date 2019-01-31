@@ -14,9 +14,7 @@ Questions|Answers|Category
 10.What should be the electric supply to be given to the robot?|electric supply must be both AC and DC |Constraints
 11.What must be the shape of robot?|Robot can be of any shape|Constraints
 12.What must be the materials used to build the robot?|No particular material as such but the bot should be strong and rugged. |Constraints
-13.What more do u want the bot to do?|1)The bot should notify the completion of assigned work.|function
- |2)The bot should indicate low charge.|
-|3)The bot should indicate after fixing 10 nuts/bolts.|
+13.What more do u want the bot to do?|1) The bot should notify the completion of assigned work. 2) The bot should indicate low charge. 3) The bot should indicate after fixing 10 nuts/bolts.| Function                           
 14.How should the bot notify these functions?|It should give an optical indication.|Function
 
 
