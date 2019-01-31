@@ -9,8 +9,9 @@ Questions|Answers|Category
 5.How much should it weigh?|Robot should weigh around 4kg |Constraints
 6.What can be the size of the robot?|dimensions of the robot should be 30cm*20cm*30cm |Constraints
 7.What should be the range between the user and robot?|range should be around 1 meter |Constraints
-8.What should be the electric supply to be given to the robot?|electric supply must be both AC and DC |Constraints
+8.What should be the electric supply to be given to the robot?|electric supply must be both AC and DC |Function
 9.What must be the shape of robot?|Robot can be of any shape|Constraints
+
 10.What must be the materials used to build the robot?|No particular material as such but the bot should be strong and rugged. |Constraints
 11.How should the robot interact with the user?|it should work by sensing the gestures given by the user |Function
 12.Do you want the robot to be stationary or moving around?|The robot should be free to move around |Function
@@ -34,10 +35,33 @@ Cost|1|***|1|1|3
 Efficiency|1|0|***|1|2
 User friendly| 0|0|0|***|0
 
+## The rank of the objectives in descending order.
+### 1. Cost
+### 2. Efficiency
+### 3. Safety
+### 4. User Freindly
+
 ## List of objectives
 1. The bot must be rugged.
 2. The bot must be affordable.
 3. The bot must be user friendly.
 4. The bot must be efficient.
 5. The bot should be portable.
-6. The bot should be 
+
+## PROBLEM DEFINITION V1.1
+###Design a rugged bot which will be very efficient,affordable and user friendly.It should be easily portable.
+
+## List of constraints 
+1.The cost of the bot should not be more than Rs.5000.
+2.The bot should weigh approximately 5kg.
+3.The dimensions should be 30cm*20cm*30*cm.
+4.The range of the bot's usage should be 1m.
+
+### PROBLEM DEFINITION V1.2
+Design a rugged bot which will be very efficient and do the job in less span of time.The bot should be affordable and must not cost more than 5000/-.The size of the bot should be of 30cm*20cm*30cm.The range of the bot should of 1m and it should be user friendly.It should be easily portable.
+
+## List of Functions
+1. The bot should blink a particular colored light to indicate the completion of a particular work.
+2. The bot should blink a particular colored light to indicate low battery levels.
+3. The bot should be able to move as per the gestures given by the user.
+4. Irrespective of the size of the nuts/bolts, the bot should be able to pick and fix the nuts/bolts as per the requirements. 
