@@ -200,10 +200,20 @@ WiFi has become an integral part of our lives today and the number of devices th
  9. https://youtu.be/W0yWIYlUgyE
  10. https://www.pantechsolutions.net/blog/top-10-gesture-recognition-projects/amp/
  11. https://www.skyfilabs.com/workshops/gesture-based-robotics
- 12. http://www.engineersgarage.com/contribution/accelero meter-based-hand-gesture-controlled-robot
+ 12. http://www.engineersgarage.com/contribution/accelerometer-based-hand-gesture-controlled-robot
  13. http://www.robotplatform.com/howto/L293/motor_driver_1.html]
-
-
+ 14. T. Shiratori and J. K. Hodgins, ―Accelerometer-based user 
+interfaces for the control of a physically simulated 
+character‖, ACM Transactions on Graphics, vol. 27, no. 5, 
+(2008), pp. 1–9.
+ 15. Luigi Lamberti & Francesco Camastra, ―Real-Time Hand 
+Gesture Recognition Using a Color Glove‖, 16th 
+international conference on Image analysis and processing: 
+Part I (ICIAP), pp. 365-373, 2011
+ 16.
+C. Helen, H. Brian, and B. Richard, ―Sign language 
+recognition,‖ in Visual Analysis of Humans. London, U.K.: 
+Springer-Verlag, 2011, pp. 539–562. 
 
 
 
