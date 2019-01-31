@@ -14,7 +14,7 @@ The project is based on wireless communication, where the data from the hand ges
 
 ![robotic arm](https://howtomechatronics.com/wp-content/uploads/2018/09/Arduino-Robot-Arm-3D-Model.jpg)
 
-## Existing solutions for the problem
+## DIY Projects
 1. Gestured based robotics
 2. Mobile robotics
 3. Bluetooth robotics
