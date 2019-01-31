@@ -112,7 +112,7 @@ To build a Gesture based Robotics Project you need 3 major components,
 3. DC Motors – It will be used to operate the robotic vehicle based on the output from the microcontroller.
 
 
-2. Mobile Robotics:
+2.Mobile Robotics:
 Mobile robotics uses the DTMF or Dual Tone Multiple Frequency to control the robot movements. DTMF is simply the tone that you can hear when you dial the numbers in your mobile phone. Each number in the dialer will be assigned with a unique frequency and we can use that to control the robot’s movement. By building this project you will learn the concepts behind the DTMF technology, working of microcontrollers and their programming.
 
 
