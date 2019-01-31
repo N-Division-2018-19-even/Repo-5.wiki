@@ -12,6 +12,17 @@ Instead of using a remote control with buttons or a joystick, the gestures of th
 The project is based on wireless communication, where the data from the hand gestures is
  transmitted to the robot over RF link (RF Transmitter – Receiver pair).
 
+## components and sub-components required:
+Sl No| Electrical components |Mechanical components
+-|-|-
+1.| Arduino UNO | Acrylic sheets
+2.| Jumping wires | Robotic claw
+3. | Relay module | Tilt bracket
+4. | DC geared motor | Buttons
+5. | Bluetooth module | Glove
+6. | Accelerometer | Regular RC wheels
+7. | Sensors 
+
 ## Material description                      
 
 ## 1.Arduino UNO:                                                    
@@ -22,6 +33,7 @@ Arduino[[1]](https://user-images.githubusercontent.com/46950879/52070195-4857720
 
 
 ![arduino](https://user-images.githubusercontent.com/46950879/52070195-48577200-25a6-11e9-87be-e1fd8fb60ee9.PNG)
+
 ## 2.Jumping wires:
 
 Stranded 22AWG jump wires with solid tips.
