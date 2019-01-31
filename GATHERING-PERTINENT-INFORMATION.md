@@ -21,7 +21,7 @@ The project is based on wireless communication, where the data from the hand ges
 
 
 
-! [arduino](https://user-images.githubusercontent.com/46950879/52070195-48577200-25a6-11e9-87be-e1fd8fb60ee9.PNG)
+![arduino](https://user-images.githubusercontent.com/46950879/52070195-48577200-25a6-11e9-87be-e1fd8fb60ee9.PNG)
 ## 2.Jumping wires:
 
 Stranded 22AWG jump wires with solid tips.
