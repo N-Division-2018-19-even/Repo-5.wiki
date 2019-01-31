@@ -53,7 +53,7 @@ User friendly| 0|0|0|***|0
 4. The bot must be efficient.
 5. The bot should be portable.
 
-## PROBLEM DEFINITION V1.1
+## PROBLEM DEFINITION Version 1.1
 ###Design a rugged bot which will be very efficient,affordable and user friendly.It should be easily portable.
 
 ## List of constraints 
@@ -62,7 +62,7 @@ User friendly| 0|0|0|***|0
 3.The dimensions should be 30cm*20cm*30*cm.
 4.The range of the bot's usage should be 1m.
 
-### PROBLEM DEFINITION V1.2
+### PROBLEM DEFINITION Version 1.2
 Design a rugged bot which will be very efficient and do the job in less span of time.The bot should be affordable and must not cost more than 5000/-.The size of the bot should be of 30cm*20cm*30cm.The range of the bot should of 1m and it should be user friendly.It should be easily portable.
 
 ## List of Functions
