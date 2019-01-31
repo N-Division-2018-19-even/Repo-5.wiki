@@ -54,16 +54,16 @@ User friendly| 0|0|0|***|0
 5. The bot should be portable.
 
 ## PROBLEM DEFINITION Version 1.1
-###Design a rugged bot which will be very efficient,affordable and user friendly.It should be easily portable.
+Design a rugged bot which will be very efficient,affordable and user friendly.It should be easily portable.
 
 ## List of constraints 
-1.The cost of the bot should not be more than Rs.5000.
-2.The bot should weigh approximately 5kg.
-3.The dimensions should be 30cm*20cm*30*cm.
-4.The range of the bot's usage should be 1m.
+1.The cost of the bot should not be more than Rs.5000.        
+2.The bot should weigh approximately 5 kg.       
+3.The dimensions should be 30cm*20cm*30*cm.             
+4.The range of the bot's usage should be 1m.          
 
-### PROBLEM DEFINITION Version 1.2
-Design a rugged bot which will be very efficient and do the job in less span of time.The bot should be affordable and must not cost more than 5000/-.The size of the bot should be of 30cm*20cm*30cm.The range of the bot should of 1m and it should be user friendly.It should be easily portable.
+##PROBLEM DEFINITION Version 1.2
+Design a rugged bot which is efficient and does the job in less span of time.The bot should be affordable and should not cost more than Rs.5000/-.The size of the bot should be of dimension 30cm*20cm*30cm. The range of the bot should be 1m and it should be user friendly.It should be easily portable.
 
 ## List of Functions
 1. The bot should blink a particular colored light to indicate the completion of a particular work.
