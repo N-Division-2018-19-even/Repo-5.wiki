@@ -14,14 +14,21 @@ The project is based on wireless communication, where the data from the hand ges
 
 ![robotic arm](https://howtomechatronics.com/wp-content/uploads/2018/09/Arduino-Robot-Arm-3D-Model.jpg)
 
-## DIY Projects
+## Existing solutions to the project:
+1. By using an accelerometer sensor.
+2. By using Dual Tone Multiple Frequency.
+3. By using Android Application and Bluetooth communication.
+4. By using IR sensors.
+5. By using Arduino Uno
+
+## DIY Projects:
 1. Gestured based robotics
 2. Mobile robotics
-3. Bluetooth robotics
-4. Maze solver robot
-5. Sensor guided robot
-6. Voice controlled robot
-7. Autonomous robot 
+3. Bluetooth robotics project
+4. Maze solver robot project
+5. Sensor guided robot project
+6. Voice controlled robot project
+7. Autonomous robot project
 
 
 ## components and sub-components required:
