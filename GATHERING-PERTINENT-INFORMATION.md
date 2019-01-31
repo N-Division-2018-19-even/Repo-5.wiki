@@ -74,21 +74,19 @@ HC‐05 module is an easy to use Bluetooth SPP (Serial Port Protocol) module,des
 Bluetooth module[[5]](https://user-images.githubusercontent.com/46950879/52073248-1564ac80-25ad-11e9-8cdb-848c71ddf428.png)
 ![image](https://user-images.githubusercontent.com/46950879/52073248-1564ac80-25ad-11e9-8cdb-848c71ddf428.png)
 
-## 6.Acrylic sheet:
-Cast acrylic sheet is a material with unique physical properties and performance characteristics. It weighs half as much as the finest optical glass, yet is equal to it in clarity and is up to 17 times more impact resistant. Cast acrylic sheet is made in over 250 colors, in thicknesses from .030" to 4.25' and can transmit ultraviolet light or filter it out, as required. Aircraft manufacturers use Cast Acrylic sheet in jets and helicopters. Because of its light and energy transmission properties architects find Cast acrylic sheet ideal for skylights, sun screens, fascia panels and dome structures. Expansion and Contraction: Cast acrylic sheet responds to temperature changes by expanding or contracting at a far greater rate than glass Flexibility: Cast acrylic sheet is much more flexible than glass or many other building materials. When using large sheets for windows, it is important that rabbets or channels be deep enough to provide support against high winds.                                          
-
-Arcylic sheet[[6]](https://user-images.githubusercontent.com/46950879/52073412-73918f80-25ad-11e9-8c0e-b5815c05c234.png)
-
-![image](https://user-images.githubusercontent.com/46950879/52073412-73918f80-25ad-11e9-8c0e-b5815c05c234.png)
-
-## 7.Accelerometer:
+## 6.Accelerometer:
 An accelerometer measures proper acceleration, which is the acceleration it experiences relative to freefall and is the acceleration felt by people and objects. Put another way, at any point in spacetime the equivalence principle guarantees the existence of a local inertial frame, and an accelerometer measures the acceleration relative to that frame. Such accelerations are popularly denoted g-force; i.e., in comparison to standard gravity.
 
 An accelerometer at rest relative to the Earth's surface will indicate approximately 1 g upwards, because any point on the Earth's surface is accelerating upwards relative to the local inertial frame (the frame of a freely falling object near the surface). To obtain the acceleration due to motion with respect to the Earth, this "gravity offset" must be subtracted and corrections made for effects caused by the Earth's rotation relative to the inertial frame.
 Accelerometer[[7]](https://user-images.githubusercontent.com/46950879/52073868-93758300-25ae-11e9-82c8-0cfdde042286.PNG)
 ![accelerometer](https://user-images.githubusercontent.com/46950879/52073868-93758300-25ae-11e9-82c8-0cfdde042286.PNG)
 
+## 1.Acrylic sheet:
+Cast acrylic sheet is a material with unique physical properties and performance characteristics. It weighs half as much as the finest optical glass, yet is equal to it in clarity and is up to 17 times more impact resistant. Cast acrylic sheet is made in over 250 colors, in thicknesses from .030" to 4.25' and can transmit ultraviolet light or filter it out, as required. Aircraft manufacturers use Cast Acrylic sheet in jets and helicopters. Because of its light and energy transmission properties architects find Cast acrylic sheet ideal for skylights, sun screens, fascia panels and dome structures. Expansion and Contraction: Cast acrylic sheet responds to temperature changes by expanding or contracting at a far greater rate than glass Flexibility: Cast acrylic sheet is much more flexible than glass or many other building materials. When using large sheets for windows, it is important that rabbets or channels be deep enough to provide support against high winds.                                          
 
+Arcylic sheet[[6]](https://user-images.githubusercontent.com/46950879/52073412-73918f80-25ad-11e9-8c0e-b5815c05c234.png)
+
+![image](https://user-images.githubusercontent.com/46950879/52073412-73918f80-25ad-11e9-8c0e-b5815c05c234.png)
 
 
 
