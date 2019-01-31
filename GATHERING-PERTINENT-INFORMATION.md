@@ -4,6 +4,7 @@ A Robot is an electro-mechanical system that is operated by a computer program. 
 Majority of the industrial robots are autonomous as they are required to operate at high speed and with great accuracy.
 But some applications require semi-autonomous or human controlled robots.
 Some of the most commonly used control systems are voice recognition, tactile or touch controlled and motion controlled.
+![](https://i.ytimg.com/vi/rejZmqRrKMc/maxresdefault.jpg)
 
 Gesture Based Robotics (also known as Accelerometer Controlled Robotics) deals with robots which involve human-machine interaction - where a robot is controlled through hand movements sensed by an accelerometer. The  Gesture Controlled Robot is based on Arduino Nano, MPU6050, RF Transmitter-Receiver Pair and L293D Motor Driver.
 
