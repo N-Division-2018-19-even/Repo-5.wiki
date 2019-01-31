@@ -106,6 +106,7 @@ A robotic arm is a type of mechanical arm, usually programmable, with similar fu
 The Pan Tilt Bracket from Syrp allows you to create dynamic 2-axis and 3-axis time-lapse and real-time videos with varied combinations of Genie and Genie Minis. Two individual brackets are included: one to mount a Genie Mini in a vertical orientation onto a second Genie Mini (or Genie), and one to mount your camera. Used together, the two brackets allow you to use the base Genie/Genie Mini to control pan axis, with the vertically oriented Genie Mini controlling the tilt axis. For 3-axis movements, use with brackets in conjunction with a slider-mounted Genie.
 
 ## 4.Button:
+By using the push buttons of transmitter, we can send commands to the receiver for controlling the movement of the wireless robotic vehicle. The receiver and two motors used for movement of robot are interfaced to the microcontroller of the robotic vehicle.
 ![button](https://user-images.githubusercontent.com/46950879/52079891-95464300-25bc-11e9-952f-801aba3e4760.PNG)
 
 ## Direct solutions available for the need statement:
