@@ -2,10 +2,10 @@
 ## Questions and Answers
 Questions|Answers|Category
 -|-|-
-1.How will the robot be used?|It will be used as an industrial bot. |Objective
-2.How much will it cost?|Cost of the robot should be around 4000/-|Objective
-3.Who all can use the robot?|Skilled people can use it |Objective
-4.What features do you expect?|it should be able to fit different sizes of nuts as per the requirements |Objective
+1.What is the use of this bot?|It will be used as an industrial bot. |Objective
+2.What is its total expense?|Cost of the robot should be around 4000/-|Objective
+3.Who are the users of the bot?|The users are skilled labours |Objective
+4.What features are expected?|It should be able to fix nuts of required sizes.|Objective
 5.How much should it weigh?|Robot should weigh around 4kg |Constraints
 6.What should be the size of the robot?|dimensions of the robot should be 30cmX20cmX30cm |Constraints
 7.What should be the range between the user and robot?|range should be around 1 meter |Constraints
