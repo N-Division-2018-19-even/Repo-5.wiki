@@ -96,11 +96,11 @@ Cast acrylic sheet is a material with unique physical properties and performance
 Arcylic sheet[[6]](https://user-images.githubusercontent.com/46950879/52073412-73918f80-25ad-11e9-8c0e-b5815c05c234.png)
 
 ![image](https://user-images.githubusercontent.com/46950879/52073412-73918f80-25ad-11e9-8c0e-b5815c05c234.png)
- ## 2.Robotic claw:
-![robotic claw](https://user-images.githubusercontent.com/46950879/52078948-8068b000-25ba-11e9-80fc-0cb67620d99a.PNG)
 
 ## 2.Robotic claw:
 A robotic arm is a type of mechanical arm, usually programmable, with similar functions to a human arm; the arm may be the sum total of the mechanism or may be part of a more complex robot. The links of such a manipulator are connected by joints allowing either rotational motion (such as in an articulated robot) or translational (linear) displacement.[1][2] The links of the manipulator can be considered to form a kinematic chain. The terminus of the kinematic chain of the manipulator is called the end effector and it is analogous to the human hand.
+
+![robotic claw](https://user-images.githubusercontent.com/46950879/52078948-8068b000-25ba-11e9-80fc-0cb67620d99a.PNG)
 
 ## Direct solutions available for the need statement:
 
