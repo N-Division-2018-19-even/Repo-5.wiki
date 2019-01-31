@@ -188,11 +188,11 @@ WiFi has become an integral part of our lives today and the number of devices th
 ## References:
  1. https://youtu.be/Lok8VrTdbIA
  2. https://www.instructables.com/id/GESTURE-controlled-Arduino-based-Rover/
-
-
-
-
-
+ 3. https://youtu.be/kRxLP5BdPQI
+ 4. https://youtu.be/bM5-nyeNjms
+ 5. https://youtu.be/Pnt2NY5J5Nk
+ 6. https://youtu.be/4oC9LkgmDWc
+ 7. https://www.pantechsolutions.net/blog/list-of-equipments-needed-for-setting-up-gesture-recognition-lab/amp/
 
 
 
