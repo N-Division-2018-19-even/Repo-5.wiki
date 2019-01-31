@@ -96,8 +96,14 @@ Cast acrylic sheet is a material with unique physical properties and performance
 Arcylic sheet[[6]](https://user-images.githubusercontent.com/46950879/52073412-73918f80-25ad-11e9-8c0e-b5815c05c234.png)
 
 ![image](https://user-images.githubusercontent.com/46950879/52073412-73918f80-25ad-11e9-8c0e-b5815c05c234.png)
+ 
+## Direct solutions available for the need statement:
 
+1. Gesture based Robotics:
 
+Gesture based robotics deals with robots that involve human-machine interaction – where the robot can be controlled through our hand movements. An accelerometer sensor can be used to control the robot’s movement which can detect the movement of our hand along 3 axes. By doing this project you will learn the concepts behind the accelerometer sensor, working of microcontrollers and their programming.
+
+![gb](https://assets.skyfilabs.com/images/gesture_based_robotics_project_for_engineering_students.jpg)
 
 
 
