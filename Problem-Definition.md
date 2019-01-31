@@ -1,1 +1,66 @@
-dtff
+# **PROBLEM DEFINITION**
+## Questions and Answers
+Questions|Answers|Category
+-|-|-
+1.How will the robot be used?|It will be used as an industrial bot. |Objective
+2.How much will it cost?|Cost of the robot should be around 4000/-|Objective
+3.Who all can use the robot?|Skilled people can use it |Objective
+4.What features do you expect?|it should be able to fit different sizes of nuts as per the requirements |Objective
+5.How much should it weigh?|Robot should weigh around 4kg |Constraints
+6.What should be the size of the robot?|dimensions of the robot should be 30cmX20cmX30cm |Constraints
+7.What should be the range between the user and robot?|range should be around 1 meter |Constraints
+8.What should be the electric supply to be given to the robot?|electric supply must be both AC and DC |Function
+9.What must be the shape of robot?|Robot can be of any shape|Constraints
+10.What must be the materials used to build the robot?|No particular material as such but the bot should be strong and rugged. |Constraints
+11.How should the robot interact with the user?|it should work by sensing the gestures given by the user |Function
+12.Do you want the robot to be stationary or moving around?|The robot should be free to move around |Function
+13.What more do u want the bot to do?|1) The bot should notify the completion of assigned work. 2) The bot should indicate low charge. 3) The bot should indicate after fixing 10 nuts/bolts.| Function                           
+14.How should the bot notify these functions?|It should give an optical indication.|Function
+
+## Requirements as per survey
+Observation and from Lit.Survey|Requirements
+-|- 
+1.Based on the weight of the bot required by the client |The bot should not weigh more than 5 kg. 
+2.Based on the dimensions of the bot | The dimensions of the bot must be 30cm*20cm*30cm
+3.Based on the cost of competing products in the market |The bot must cost between Rs.4000 to Rs.5000
+4.People have tendency to buy the attractive and affordable goods | The bot must be good looking
+5.Based on the indications given by the bot to the client | The bot should notify the completion of job, number of nuts/bolts fixed and that the battery is low 
+
+## Pairwise comparison chart
+Needs|Safety|Cost|Efficiency|User friendly|Score
+-|-|-|-|-|-
+Safety|***|0|0|1|1
+Cost|1|***|1|1|3
+Efficiency|1|0|***|1|2
+User friendly| 0|0|0|***|0
+
+## The rank of the objectives in descending order.
+### 1. Cost
+### 2. Efficiency
+### 3. Safety
+### 4. User Freindly
+
+## List of objectives
+1. The bot must be rugged.
+2. The bot must be affordable.
+3. The bot must be user friendly.
+4. The bot must be efficient.
+5. The bot should be portable.
+
+## PROBLEM DEFINITION V1.1
+###Design a rugged bot which will be very efficient,affordable and user friendly.It should be easily portable.
+
+## List of constraints 
+1.The cost of the bot should not be more than Rs.5000.
+2.The bot should weigh approximately 5kg.
+3.The dimensions should be 30cm*20cm*30*cm.
+4.The range of the bot's usage should be 1m.
+
+### PROBLEM DEFINITION V1.2
+Design a rugged bot which will be very efficient and do the job in less span of time.The bot should be affordable and must not cost more than 5000/-.The size of the bot should be of 30cm*20cm*30cm.The range of the bot should of 1m and it should be user friendly.It should be easily portable.
+
+## List of Functions
+1. The bot should blink a particular colored light to indicate the completion of a particular work.
+2. The bot should blink a particular colored light to indicate low battery levels.
+3. The bot should be able to move as per the gestures given by the user.
+4. Irrespective of the size of the nuts/bolts, the bot should be able to pick and fix the nuts/bolts as per the requirements. 
