@@ -27,9 +27,9 @@ Observation and from Lit.Survey|Requirements
 5.Based on the indications given by the bot to the client | The bot should notify the completion of job, number of nuts/bolts fixed and that the battery is low 
 
 ## Pairwise comparison chart
-Needs|Safety|Cost|Efficiency|User friendly
--|-|-|-|-
-Safety|***|0|0|1
-Cost|1|***|1|1
-Efficiency|1|0|***|1
-User friendly| 0|0|0|***
+Needs|Safety|Cost|Efficiency|User friendly|Score
+-|-|-|-|-|-
+Safety|***|0|0|1|1
+Cost|1|***|1|1|3
+Efficiency|1|0|***|1|2
+User friendly| 0|0|0|***|0
