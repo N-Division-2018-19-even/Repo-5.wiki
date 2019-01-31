@@ -148,7 +148,7 @@ To build a Gesture based Robotics Project you need 3 major components,
 
 Mobile robotics uses the DTMF or Dual Tone Multiple Frequency to control the robot movements. DTMF is simply the tone that you can hear when you dial the numbers in your mobile phone. Each number in the dialer will be assigned with a unique frequency and we can use that to control the robot’s movement. By building this project you will learn the concepts behind the DTMF technology, working of microcontrollers and their programming.
 
-![](![](https://image.ibb.co/eSX3F7/bluetooth_robotics_project.jpg))
+![](https://image.ibb.co/eSX3F7/bluetooth_robotics_project.jpg)
 
 3 major components are required to build the mobile robotics project,
 
@@ -171,7 +171,7 @@ To build this Smart Irrigation Project you will need 3 major components,
 ### 4.Sensor Guided Robotics Project
 Sensors are one of the major components that is used extensively in robotics projects. By doing this project you can understand about the integration, calibration and testing of sensors. Here you can use IR sensors to detect the obstacles and program the robot to follow or avoid it. IR sensors can sense the Infra-red rays that will be emitted from obstacles and use that to send signals to the micro-controller.
 
-![Robot using ultrasonic sensor](https://5.imimg.com/data5/GC/MP/MY-6366772/be60144-arduino-based-robotic-kits-500x500.jpg))
+![Robot using ultrasonic sensor](https://5.imimg.com/data5/GC/MP/MY-6366772/be60144-arduino-based-robotic-kits-500x500.jpg)
 
 
 You need 3 major components to build this project,
