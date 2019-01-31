@@ -1,6 +1,6 @@
 # **PROBLEM DEFINITION**
 ## Case study
-   1.Need statement:Gesture based robotics.
+   1.Need statement:Gesture based robotics
    2.Designers:
    3.Clients: Prof.Raghuraja
    4.Users:Skilled labours
