@@ -87,15 +87,7 @@ Accelerometer[[7]](https://user-images.githubusercontent.com/46950879/52073868-9
 ![accelerometer](https://user-images.githubusercontent.com/46950879/52073868-93758300-25ae-11e9-82c8-0cfdde042286.PNG)
 
 ## 7.Sensors:
-In the industrial and automation world, machines need sensors to provide them with the required information to execute a proper operation. A lot of sensors can be added to different robots to increase their adaptability. We see a lot of collaborative robots having integrated force torque sensors and cameras in order to have a better perspective on their operations and also to provide the safest workspace. This made us think it would be a good thing to enumerate the different sensors that can be integrated into a robotic cell. Flex sensors and contact sensors can be used in the robot.
-### Flex Sensors:
-Flex sensors are analog resistors. These resistors work as 
-variable analog voltage divider. Inside the flex sensor are 
-carbon resistive elements with thin flexible substrate. 
-More carbon means less resistance. When the substrate is 
-bent the sensor produces resistance output relative to the 
-bend radius. The flex sensor achieves great form-factor 
-on a thin flexible substrate. 
+In the industrial and automation world, machines need sensors to provide them with the required information to execute a proper operation. A lot of sensors can be added to different robots to increase their adaptability. We see a lot of collaborative robots having integrated force torque sensors and cameras in order to have a better perspective on their operations and also to provide the safest workspace. This made us think it would be a good thing to enumerate the different sensors that can be integrated into a robotic cell. 
 
 ## Mechanism of Mechanical components
 ## 1.Acrylic sheet:
@@ -115,9 +107,12 @@ Gesture based robotics deals with robots that involve human-machine interaction 
 
 To build a Gesture based Robotics Project you need 3 major components,
 
-Microcontroller – It acts as the brain of the robot and controls the voltage given to the motors.
-ADXL 335 – It is the accelerometer sensor that can be used to detect the hand movement.
-DC Motors – It will be used to operate the robotic vehicle based on the output from the microcontroller.
+1. Microcontroller – It acts as the brain of the robot and controls the voltage given to the motors.
+2. ADXL 335 – It is the accelerometer sensor that can be used to detect the hand movement.
+3. DC Motors – It will be used to operate the robotic vehicle based on the output from the microcontroller.
+
+2. 2. Mobile Robotics:
+Mobile robotics uses the DTMF or Dual Tone Multiple Frequency to control the robot movements. DTMF is simply the tone that you can hear when you dial the numbers in your mobile phone. Each number in the dialer will be assigned with a unique frequency and we can use that to control the robot’s movement. By building this project you will learn the concepts behind the DTMF technology, working of microcontrollers and their programming.
 
 
 
