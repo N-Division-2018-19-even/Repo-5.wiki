@@ -128,6 +128,8 @@ Mobile robotics uses the DTMF or Dual Tone Multiple Frequency to control the rob
 Bluetooth Robotics Project for Engineering Students
 Bluetooth controlled robotics involves the operation of robots in accordance with the signals sent from a smart phone using an Android Application and Bluetooth communication. Bluetooth communication will be used to establish a connection between the user and the system where a microcontroller will be used to process the signals. These kinds of robots have its applications varying from operating a remote vehicle to carrying out unmanned missions.
 
+![bb](https://assets.skyfilabs.com/images/mobile_robotics_project_for_engineering_students.jpg)
+
 To build this Smart Irrigation Project you will need 3 major components,
 
 1. Microcontroller – It acts as the brain of the robot and controls the voltage given to the motors.
