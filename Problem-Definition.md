@@ -15,9 +15,9 @@ Questions|Answers|Category
 5.what should be the weight of the bot?|Bot should weigh around 4 kg. |Constraints
 6.What should be the size of the bot?|Dimensions of the robot should be 30cmX20cmX30cm .|Constraints
 7.What should be the range between the user and robot?|Range should be around 1 meter. |Constraints
-8.What can be the sources of supply of electricity?|Electric supply must be both AC and DC. |Function
-9.What must be the shape of robot?|Robot can be of any shape|Constraints
-10.What must be the materials used to build the robot?|No particular material as such but the bot should be strong and rugged. |Constraints
+8.What must be the shape of robot?|Robot can be of any shape|Constraints
+9.What must be the materials used to build the robot?|No particular material as such but the bot should be strong and rugged. |Constraints
+10.What can be the sources of supply of electricity?|Electric supply must be both AC and DC. |Function
 11.How should the robot interact with the user?|it should work by sensing the gestures given by the user |Function
 12.Should the bot be stationary or mobile?|The bot should be free to move around. |Function
 13.What other functions should bot perform?|1) The bot should notify the completion of assigned work. 2) The bot should indicate low charge. 3) The bot should indicate after fixing 10 nuts/bolts.| Function                           
