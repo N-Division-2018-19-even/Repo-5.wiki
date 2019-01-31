@@ -128,7 +128,7 @@ Expensive high-end wired gloves can also provide haptic feedback, which is a sim
 
 ## Direct solutions available for the need statement:
 
-1. **Gesture based Robotics:**
+### 1.Gesture based Robotics
 
 Gesture based robotics deals with robots that involve human-machine interaction – where the robot can be controlled through our hand movements. An accelerometer sensor can be used to control the robot’s movement which can detect the movement of our hand along 3 axes. By doing this project you will learn the concepts behind the accelerometer sensor, working of microcontrollers and their programming.
 
@@ -144,7 +144,7 @@ To build a Gesture based Robotics Project you need 3 major components,
 3. DC Motors – It will be used to operate the robotic vehicle based on the output from the microcontroller.
 
 
-2.**Mobile Robotics:**
+### 2.Mobile Robotics
 
 Mobile robotics uses the DTMF or Dual Tone Multiple Frequency to control the robot movements. DTMF is simply the tone that you can hear when you dial the numbers in your mobile phone. Each number in the dialer will be assigned with a unique frequency and we can use that to control the robot’s movement. By building this project you will learn the concepts behind the DTMF technology, working of microcontrollers and their programming.
 
@@ -156,7 +156,7 @@ Mobile robotics uses the DTMF or Dual Tone Multiple Frequency to control the rob
 2. DTMF Module – It will be embedded in the robot and connected to a mobile via AUX cable
 3. DC Motors – It will be used to operate the robotic vehicle based on the output from the microcontroller
 
-3. **Bluetooth Robotics:**
+### 3.Bluetooth Robotics
 Bluetooth Robotics Project for Engineering Students
 Bluetooth controlled robotics involves the operation of robots in accordance with the signals sent from a smart phone using an Android Application and Bluetooth communication. Bluetooth communication will be used to establish a connection between the user and the system where a microcontroller will be used to process the signals. These kinds of robots have its applications varying from operating a remote vehicle to carrying out unmanned missions.
 
@@ -168,7 +168,7 @@ To build this Smart Irrigation Project you will need 3 major components,
 2. Bluetooth Module – It will be embedded in the robot & will be used to establish a communication channel between the robot and user.
 3. DC Motors – It will be used to operate the robotic vehicle based on the output from the microcontroller.
 
-4. **Sensor Guided Robotics Project:**
+### 4.Sensor Guided Robotics Project
 Sensors are one of the major components that is used extensively in robotics projects. By doing this project you can understand about the integration, calibration and testing of sensors. Here you can use IR sensors to detect the obstacles and program the robot to follow or avoid it. IR sensors can sense the Infra-red rays that will be emitted from obstacles and use that to send signals to the micro-controller.
 
 ![Robot using ultrasonic sensor](https://5.imimg.com/data5/GC/MP/MY-6366772/be60144-arduino-based-robotic-kits-500x500.jpg))
