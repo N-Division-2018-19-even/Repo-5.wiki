@@ -14,6 +14,16 @@ The project is based on wireless communication, where the data from the hand ges
 
 ![robotic arm](https://howtomechatronics.com/wp-content/uploads/2018/09/Arduino-Robot-Arm-3D-Model.jpg)
 
+## Existing solutions for the problem
+1. Gestured based robotics
+2. Mobile robotics
+3. Bluetooth robotics
+4. Maze solver robot
+5. Sensor guided robot
+6. Voice controlled robot
+7. Autonomous robot 
+
+
 ## components and sub-components required:
 Sl No| Electrical components |Mechanical components
 -|-|-
@@ -78,14 +88,6 @@ An accelerometer at rest relative to the Earth's surface will indicate approxima
 Accelerometer[[7]](https://user-images.githubusercontent.com/46950879/52073868-93758300-25ae-11e9-82c8-0cfdde042286.PNG)
 ![accelerometer](https://user-images.githubusercontent.com/46950879/52073868-93758300-25ae-11e9-82c8-0cfdde042286.PNG)
 
-## Existing solutions for the problem
-1. Gestured based robotics
-2. Mobile robotics
-3. Bluetooth robotics
-4. Maze solver robot
-5. Sensor guided robot
-6. Voice controlled robot
-7. Autonomous robot 
 
 
 
