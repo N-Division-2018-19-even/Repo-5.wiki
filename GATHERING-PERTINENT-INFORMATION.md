@@ -156,7 +156,7 @@ You need 3 major components to build this project,
 3. DC Motors – It will be used to operate the robotic vehicle based on the output from the microcontroller.
 
 
-5. WiFi controlled Robotics Project:
+5. **WiFi controlled Robotics Project:**
 WiFi has become an integral part of our lives today and the number of devices that are connected to the Internet keeps on increasing because of the advancements in this technology. This project will help you to understand the integration of the Internet and embedded technology. By doing this project you will a robot that can be operated remotely via a computer/ website using WiFi as the mode of communication. A WiFi module should be used to establish a connection between the robot and the user.
 
 3 major components are needed to build WiFi controlled Robotics Project,
