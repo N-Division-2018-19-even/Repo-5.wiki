@@ -137,6 +137,9 @@ Gesture based robotics deals with robots that involve human-machine interaction 
 To build a Gesture based Robotics Project you need 3 major components,
 
 1. Microcontroller – It acts as the brain of the robot and controls the voltage given to the motors.
+
+![jh](https://www.google.com/imgres?imgurl=http%3A%2F%2Fintervalzero.com%2Fassets%2Fimage_3.jpg&imgrefurl=https%3A%2F%2Fwww.intervalzero.com%2Fembedded%2Fhow-microcontrollers-work%2F&docid=SB-zplIi7A9ElM&tbnid=RPa_SFJVEy67xM%3A&vet=10ahUKEwiS2KK15ZjgAhUTfn0KHWgLDCcQMwhqKAAwAA..i&w=400&h=300&bih=706&biw=1536&q=microcontroller&ved=0ahUKEwiS2KK15ZjgAhUTfn0KHWgLDCcQMwhqKAAwAA&iact=mrc&uact=8)
+
 2. ADXL 335 – It is the accelerometer sensor that can be used to detect the hand movement.
 3. DC Motors – It will be used to operate the robotic vehicle based on the output from the microcontroller.
 
