@@ -20,9 +20,9 @@ Questions|Answers|Category
 ## Requirements as per survey
 Observation and from Lit.Survey|Requirements
 -|- 
-1. Based on the weight of the bot required by the client|The bot should not weigh more than 5 kg. 
-2. Based on the dimensions of the bot | The dimensions of the bot must be 30cm*20cm*30cm
-3. Based on the cost of competing products in the market|The bot must cost between Rs.4000 to Rs.5000
-4. People have the tendency to take the attractive and colorful things | The bot must be good looking
+1.Based on the weight of the bot required by the client |The bot should not weigh more than 5 kg. 
+2.Based on the dimensions of the bot | The dimensions of the bot must be 30cm*20cm*30cm
+3.Based on the cost of competing products in the market |The bot must cost between Rs.4000 to Rs.5000
+4.People have the tendency to take the attractive and colorful things | The bot must be good looking
 
 
