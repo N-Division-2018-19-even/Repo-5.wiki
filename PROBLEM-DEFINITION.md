@@ -1,10 +1,10 @@
 # **Problem definition**
 ## Case study:
 
-   1.Need statement:Gesture based robot                
-   2.Designers: Chinmay Mone, Saya Gowthami, Vinay S G, Vaishnavi H         
-   3.Clients: Mr.Raghuraja         
-   4.Users:Skilled labours             
+  ###  1.Need statement: Gesture based robot                
+  ###  2.Designers: Chinmay Mone, Saya Gowthami, Vinay S G, Vaishnavi H         
+  ###  3.Clients: Mr.Raghuraja         
+  ###  4.Users: Skilled labours             
 
 ## Questions and Answers
 Questions|Answers|Category
@@ -75,4 +75,4 @@ Design a rugged bot which is efficient and does the job accurately.The bot shoul
 5.The bot should detect obstacles in it's movement.
 
 ## PROBLEM DEFINITION Version 1.3
- Design a good looking and rugged bot controlled on the gestures shown by the user.The bot can be used by the mildly skilled  industrial workers.It must be able to fix nuts and bolts of various sizes to the desired location of the user.It should be highly productive.The bot should be affordable that is it should not cost more than Rs.5000 so that even small scale industries could afford it.The robot should not weigh more than 5kg and it's dimensions should be 30cmX20cmX30cm.The bot should be operable from a distance of 1m and should be mobile.The movements of the bot depends on the gestures given by the user.It should be user friendly.The robot should be able to indicate  once it has fixed 10 screws as if a cycle of screws are done fixing.The robot should detect the obstacles in its .The robot should notify the user as soon as the job is done. It should also indicate the number of cycles it has completed.The robot should work on both DC and AC electrical supply.The robot should able to fix nuts and bolts of all the available sizes.The robot should be handy and be easily portable for use.
+ Design a good looking and rugged bot controlled on the gestures shown by the user.The bot can be used by the mildly skilled  industrial workers.It must be able to fix nuts and bolts of various sizes to the desired location of the user.It should be productive.The bot should be affordable that is it should not cost more than Rs.5000 so that even small scale industries could afford it.The robot should not weigh more than 5kg and it's dimensions should be 30cmX20cmX30cm.The bot should be operable from a distance of 1m and should be mobile.The movements of the bot depends on the gestures given by the user.It should be user friendly.The robot should be able to indicate  once it has fixed 10 screws as if a cycle of screws are done fixing.The robot should detect the obstacles in its path.The robot should notify the user as soon as the job is done. It should also indicate the number of cycles it has completed.The robot should work on both DC and AC electrical supply.The robot should able to fix nuts and bolts of all the available sizes.The robot should be handy and be easily portable for use.
