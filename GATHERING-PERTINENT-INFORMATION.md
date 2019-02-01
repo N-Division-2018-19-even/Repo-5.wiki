@@ -107,9 +107,13 @@ A robotic arm is a type of mechanical arm, usually programmable, with similar fu
 The Pan Tilt Bracket from Syrp allows you to create dynamic 2-axis and 3-axis time-lapse and real-time videos with varied combinations of Genie and Genie Minis. Two individual brackets are included: one to mount a Genie Mini in a vertical orientation onto a second Genie Mini (or Genie), and one to mount your camera. Used together, the two brackets allow you to use the base Genie/Genie Mini to control pan axis, with the vertically oriented Genie Mini controlling the tilt axis. For 3-axis movements, use with brackets in conjunction with a slider-mounted Genie.
 ![tilt](https://user-images.githubusercontent.com/46950879/52080508-f1f62d80-25bd-11e9-841e-677935298aa7.PNG)
 
-## 4.Button:
-By using the push buttons of transmitter, we can send commands to the receiver for controlling the movement of the wireless robotic vehicle. The receiver and two motors used for movement of robot are interfaced to the microcontroller of the robotic vehicle.
-![button](https://user-images.githubusercontent.com/46950879/52079891-95464300-25bc-11e9-952f-801aba3e4760.PNG)
+## 4.Pushbutton switch:
+   Pushbutton switch consist of three parts:Actuators , Groves ,Stationary contacts.
+The actuator extends towards the bottom of switch and emerges out as thin cylinder.It also consist of two stationary metal contact legs at the buttom.A groovy (a long narrow channel or funnel) shape is provided for easy mounting.
+The external body of push button switches is made from polymer plastics and can have multiple shapes, sizes and output terminals depending upon its use.                                                                                   
+                               Pushbutton switch are used to send commands from transmitter to receiver for controlling the movement of wireless robotic vehicle. The receiver and two motor  used for movement of robot are interfaced to the microcontroller of the robotic vehicle.It has two states open and close.During the open state of the push button switch where the spring is at its rest state and the movable contact is not bridging the gap between stationary contacts. During closed state of the switch where the spring is compressed enough so that the movable contact can connect to the stationary contacts and push button switch starts to conduct.
+Pushbutton switch[[9]]![push button switch](https://user-images.githubusercontent.com/46950879/52140002-a1dba180-2677-11e9-8189-7e9b604e9af9.PNG)
+
 
 ## 5.Regular RC wheels
 These will be used by the robot for its mobility.They give the grip for the device to move around easily.
