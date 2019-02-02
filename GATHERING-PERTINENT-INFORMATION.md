@@ -127,8 +127,10 @@ Wheels[[14]](https://images-na.ssl-images-amazon.com/images/I/61QsH4-%2BziL._SX4
 ![](https://images-na.ssl-images-amazon.com/images/I/61QsH4-%2BziL._SX425_.jpg)
 
 ## 6.Glove
-Various sensor technologies are used to capture physical data such as bending of fingers. Often a motion tracker, such as a magnetic tracking device or inertial tracking device, is attached to capture the global position/rotation data of the glove. These movements are then interpreted by the software that accompanies the glove, so any one movement can mean any number of things. Gestures can then be categorized into useful information, such as to recognize sign language or other symbolic functions.
-Expensive high-end wired gloves can also provide haptic feedback, which is a simulation of the sense of touch. This allows a wired glove to also be used as an output device. Traditionally, wired gloves have only been available at a huge cost, with the finger bend sensors and the tracking device having to be bought separately.
+The glove consist of various sensors which capture physical data such as bending of fingers,hand movements etc.It consist of motion track ,such as a magnetic tracking device or inertial tracking device which captures the position/rotation data of the glove.Further the movements are interpreted by a software attached to glove using the data.  Gestures can then be categorized into useful information, such as to recognize sign language or other symbolic functions.
+                                 Expensive high-end wired gloves are used to provide feedback with input provided in the form of touch.In this case the wired glove is used as an output device. But wired gloves are available at huge cost,
+with the finger bend sensors and the tracking device having to be bought separately.
+
 Gloves[[15]](https://s3-us-west-2.amazonaws.com/uw-s3-cdn/wp-content/uploads/sites/6/2016/04/04154728/SignAloud-gloves.jpg)
 ![](https://s3-us-west-2.amazonaws.com/uw-s3-cdn/wp-content/uploads/sites/6/2016/04/04154728/SignAloud-gloves.jpg)
 
