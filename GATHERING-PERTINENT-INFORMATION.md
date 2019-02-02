@@ -24,13 +24,13 @@ The project is based on wireless communication, where the data from the hand ges
  3. Using adhesives
  
 ## DIY Projects:
-1. Gestured based robotics
-2. Mobile robotics
-3. Bluetooth robotics
-4. Maze solver robot
-5. Sensor guided robot
-6. Voice controlled robot
-7. Autonomous robot 
+1. Gestured based robot.
+2. Mobile robot.
+3. Bluetooth robot.
+4. Maze solver robot.
+5. Sensor guided robot.
+6. Voice controlled robot.
+7. Ball tracking robot.
 
 
 ## Components and sub-components required:
