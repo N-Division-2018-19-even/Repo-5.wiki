@@ -144,27 +144,34 @@ Gloves[[15]](https://s3-us-west-2.amazonaws.com/uw-s3-cdn/wp-content/uploads/sit
 Gesture based robotics deals with robots that involve human-machine interaction – where the robot can be controlled through our hand movements. An accelerometer sensor can be used to control the robot’s movement which can detect the movement of our hand along 3 axes. By doing this project you will learn the concepts behind the accelerometer sensor, working of microcontrollers and their programming.
 
 ![gb](https://assets.skyfilabs.com/images/gesture_based_robotics_project_for_engineering_students.jpg)
+[[16]](https://assets.skyfilabs.com/images/gesture_based_robotics_project_for_engineering_students.jpg)
 
 To build a Gesture based Robotics Project you need 3 major components,
 
 1. Microcontroller – It acts as the brain of the robot and controls the voltage given to the motors.
+[[17]](https://www.elprocus.com/wp-content/uploads/2013/02/12.jpg)
 ![](https://www.elprocus.com/wp-content/uploads/2013/02/12.jpg)
 2. ADXL 335 – It is the accelerometer sensor that can be used to detect the hand movement.
+[[18]](http://www.hobbytronics.co.uk/image/cache/data/ht/sensors/adxl335-breakout-500x500.jpg)
 ![](http://www.hobbytronics.co.uk/image/cache/data/ht/sensors/adxl335-breakout-500x500.jpg)
 3. DC Motors – It will be used to operate the robotic vehicle based on the output from the microcontroller.
+[[19]](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)
 ![](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)
+
 
 
 ### 2.Mobile Robotics
 
 Mobile robotics uses the DTMF or Dual Tone Multiple Frequency to control the robot movements. DTMF is simply the tone that you can hear when you dial the numbers in your mobile phone. Each number in the dialer will be assigned with a unique frequency and we can use that to control the robot’s movement. By building this project you will learn the concepts behind the DTMF technology, working of microcontrollers and their programming.
 
+[[20]](https://assets.skyfilabs.com/images/mobile_robotics_project_for_engineering_students.jpg)
 ![bb](https://assets.skyfilabs.com/images/mobile_robotics_project_for_engineering_students.jpg)
 
 3 major components are required to build the mobile robotics project,
 
 1. Microcontroller – It acts as the brain of the robot and controls the voltage given to the motors
 2. DTMF Module – It will be embedded in the robot and connected to a mobile via AUX cable
+[[21]](https://roboindia.com/store/image/cache/catalog/Products/DTMF/DTMF-robot-robo-india-4-500x500.jpg)
 ![](https://roboindia.com/store/image/cache/catalog/Products/DTMF/DTMF-robot-robo-india-4-500x500.jpg)
 3. DC Motors – It will be used to operate the robotic vehicle based on the output from the microcontroller
 
@@ -172,18 +179,22 @@ Mobile robotics uses the DTMF or Dual Tone Multiple Frequency to control the rob
 Bluetooth Robotics Project for Engineering Students
 Bluetooth controlled robotics involves the operation of robots in accordance with the signals sent from a smart phone using an Android Application and Bluetooth communication. Bluetooth communication will be used to establish a connection between the user and the system where a microcontroller will be used to process the signals. These kinds of robots have its applications varying from operating a remote vehicle to carrying out unmanned missions.
 
+[[22]](https://image.ibb.co/eSX3F7/bluetooth_robotics_project.jpg)
 ![](https://image.ibb.co/eSX3F7/bluetooth_robotics_project.jpg)
+
 
 To build this Smart Irrigation Project you will need 3 major components,
 
 1. Microcontroller – It acts as the brain of the robot and controls the voltage given to the motors.
 2. Bluetooth Module – It will be embedded in the robot & will be used to establish a communication channel between the robot and user.
+[[23]](https://images-na.ssl-images-amazon.com/images/I/41wOWt0dBEL.jpg)
 ![](https://images-na.ssl-images-amazon.com/images/I/41wOWt0dBEL.jpg)
 3. DC Motors – It will be used to operate the robotic vehicle based on the output from the microcontroller.
 
 ### 4.Sensor Guided Robotics Project
 Sensors are one of the major components that is used extensively in robotics projects. By doing this project you can understand about the integration, calibration and testing of sensors. Here you can use IR sensors to detect the obstacles and program the robot to follow or avoid it. IR sensors can sense the Infra-red rays that will be emitted from obstacles and use that to send signals to the micro-controller.
 
+Robot using ultrasonic sensor[[24]](https://5.imimg.com/data5/GC/MP/MY-6366772/be60144-arduino-based-robotic-kits-500x500.jpg)
 ![Robot using ultrasonic sensor](https://5.imimg.com/data5/GC/MP/MY-6366772/be60144-arduino-based-robotic-kits-500x500.jpg)
 
 
@@ -191,19 +202,23 @@ You need 3 major components to build this project,
 
 1. Microcontroller – It acts as the brain of the robot and controls operation of the motors
 2. IR sensors – It will be embedded in the robot & will be used to detect the objects in the path and send signals to the micro-controller
+[[25]](https://5.imimg.com/data5/PH/XF/MY-45321773/ir-sensor-module-for-arduino-2f-rasberry-pi-500x500.jpg)
 ![](https://5.imimg.com/data5/PH/XF/MY-45321773/ir-sensor-module-for-arduino-2f-rasberry-pi-500x500.jpg)
 3. DC Motors – It will be used to operate the robotic vehicle based on the output from the microcontroller.
 
 ### 5.WiFi controlled Robotics Project
 WiFi has become an integral part of our lives today and the number of devices that are connected to the Internet keeps on increasing because of the advancements in this technology. This project will help you to understand the integration of the Internet and embedded technology. By doing this project you will a robot that can be operated remotely via a computer/ website using WiFi as the mode of communication. A WiFi module should be used to establish a connection between the robot and the user.
 
+[[26]](https://i.ytimg.com/vi/3e4sASuxNYU/maxresdefault.jpg)
 ![](https://i.ytimg.com/vi/3e4sASuxNYU/maxresdefault.jpg)
 
 ###3 Major components are needed to build WiFi controlled Robotics Project,
 
 1. Micro-controller – It acts as the brain of the robot and controls operation of the motors
 2. ESP8266 WiFi Module – It will be embedded in the robot & will be used to establish connection between the micro controller and the embedded system
+[[27]](https://www.electronicwings.com/public/images/user_images/images/Sensor%20%26%20Modules/ESP8266/esp8266.jpg)
 ![](https://www.electronicwings.com/public/images/user_images/images/Sensor%20%26%20Modules/ESP8266/esp8266.jpg)
+
 
 3. DC Motors – It will be used to operate the robotic vehicle based on the output from the micro-controller
 
