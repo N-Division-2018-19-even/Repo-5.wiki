@@ -52,8 +52,6 @@ Sl No| Electrical components |Mechanical components
 
 Arduino[[3]](https://user-images.githubusercontent.com/46950879/52070195-48577200-25a6-11e9-87be-e1fd8fb60ee9.PNG)
 
-
-
 ![arduino](https://user-images.githubusercontent.com/46950879/52070195-48577200-25a6-11e9-87be-e1fd8fb60ee9.PNG)
 
 ## 2.Jumping wires:
