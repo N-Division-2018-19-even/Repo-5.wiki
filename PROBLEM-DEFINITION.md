@@ -34,15 +34,15 @@ Observation and from Lit.Survey|Requirements
 6.Based on the indications given by the bot to the client | The bot should notify the completion of job, number of nuts/bolts fixed and that the battery is low 
 
 ## Pairwise comparison chart
-Needs|Compatibility|Affordable|Strength|User friendly|Score
+Needs|Compatibility|Interactive|Strength|User friendly|Score
 -|-|-|-|-|-
 Compatibility|***|0|0|1|1
-Affordable|1|***|1|1|3
+Interactive|1|***|1|1|3
 Strength|1|0|***|1|2
 User friendly| 0|0|0|***|0
 
 ## The rank of the objectives in descending order.
-### 1. Affordable
+### 1. Interactive
 ### 2. Strength
 ### 3. Compatibility
 ### 4. User Friendly
@@ -61,7 +61,8 @@ Design a rough textured and strong bot which will be compatible to both AC and D
 1.The cost of the bot should not be more than Rs.5000.        
 2.The bot should weigh approximately 5 kg.       
 3.The dimensions should be 30cmX20cmX30cm.             
-4.The range of the bot's usage should be within the radius of 1m.          
+4.The range of the bot's usage should be within the radius of 1m. 
+5.the bot should be able to fix nuts of 10mm diameter.          
 
 ## PROBLEM DEFINITION Version 1.2                                                
 Design a strong and rough textured bot which is compatible to AC and DC supply.The bot should be affordable and should not cost more than Rs.5000/-.The size of the bot should be of dimension 30cmX20cmX30cm and should not weigh more than 5kg. The range of the bot should be within the radius of 1m and it should be user friendly.It should be easily portable.
@@ -76,4 +77,4 @@ Design a strong and rough textured bot which is compatible to AC and DC supply.T
 
 
 ## PROBLEM DEFINITION Version 1.3
- Design a good looking,strong and rough textured bot controlled on the gestures shown by the user.The bot can be used by the mildly skilled  industrial workers.It should be compatible to both AC and DC supply.It should be able to fix nuts and bolts of various sizes to the desired location of the user.The bot should be affordable that is it should not cost more than Rs.5000 so that even small scale industries could afford it.The robot should not weigh more than 5kg and it's dimensions should be 30cmX20cmX30cm.The bot should be operable within a radius of 1m around the bot and should be mobile.The movements of the bot depends on the gestures given by the user.It should be user friendly.The robot should be able to indicate  once it has fixed 10 screws as if a cycle of screws are done fixing.The robot should detect the obstacles in its path.The robot should notify the user as soon as the job is done. It should also indicate the number of cycles it has completed.The robot should able to fix nuts and bolts of all the available sizes.The robot should be handy and be easily portable for use.
+ Design a good looking,strong and rough textured bot controlled on the gestures shown by the user.The bot can be used by the mildly skilled  industrial workers.It should be compatible to both AC and DC supply.It should be able to fix nuts and bolts of various sizes to the desired location of the user.The bot should be affordable that is it should not cost more than Rs.5000 so that even small scale industries could afford it and it should be an interactive bot with the users.The robot should not weigh more than 5kg and it's dimensions should be 30cmX20cmX30cm.The bot should be operable within a radius of 1m around the bot and should be mobile.The movements of the bot depends on the gestures given by the user.It should be user friendly.The robot should be able to indicate  once it has fixed 10 screws as if a cycle of screws are done fixing.The robot should detect the obstacles in its path.The robot should notify the user as soon as the job is done. It should also indicate the number of cycles it has completed.The robot should able to fix nuts and bolts of all the available sizes.The robot should be handy and be easily portable for use.
