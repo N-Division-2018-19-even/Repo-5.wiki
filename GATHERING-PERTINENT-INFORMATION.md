@@ -50,7 +50,7 @@ Sl No| Electrical components |Mechanical components
   The Arduino UNO is based on the Microchip ATmega328P microcontroller and developed by Arduino. The board is equipped with sets of digital and analog input/output (I/O) pins.The board has 14 Digital pins, 6 Analog pins, and programmable with the Arduino IDE (Integrated Development Environment) via a type B USB cable. It can be powered by a USB cable or by an external 9 volt battery. Layout and production files for some versions of the hardware are also available.The Uno board is the first in a series of USB Arduino boards, and the reference model for the Arduino platform.The ATmega328 on the Arduino Uno comes preprogrammed that allows uploading new code to it without the use of an external hardware programmer. It communicates using the original STK500 protocol. Instead, it uses the Atmega16U2 (Atmega8U2 up to version R2) programmed as a USB-to-serial converter. Arduino UNO is used for building digital devices and interactive objects that can sense and control objects in the physical and digital world.    
        it’s like a little computer that can be programmed to do things, and it interacts with the world through electronic sensors, lights, and motors. It’s the ultimate tinkering tool.                                  
 
-Arduino (https://user-images.githubusercontent.com/46950879/52070195-48577200-25a6-11e9-87be-e1fd8fb60ee9.PNG)
+Arduino [[3]] (https://user-images.githubusercontent.com/46950879/52070195-48577200-25a6-11e9-87be-e1fd8fb60ee9.PNG)
 
 
 
