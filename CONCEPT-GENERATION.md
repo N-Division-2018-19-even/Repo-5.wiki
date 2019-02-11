@@ -18,6 +18,14 @@ NO|INPUT|OUTPUT|
 ## GLASS BOX:   
                                                             
 ![glass box](https://user-images.githubusercontent.com/46950879/52572610-33000480-2e3e-11e9-8413-457bd00a8e0a.PNG)
+
+## Morphological Chart:
+Function|Mean-1|Mean-2|Mean-3|Mean-4
+-|-|-|-|-
+Movement|Wheels|Belt drives|Chain drives|Gear drives
+Fixing nuts|Through Gesture|Using Fasteners| | 
+Interaction|different colored LED|Beeping Sound|Vibration|Different Ringtones
+Detecting Obstacles|SONAR|Camera|Manually|Laser scanner
                                      
                                         
                                      
