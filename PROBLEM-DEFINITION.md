@@ -58,11 +58,11 @@ User friendly| 0|0|0|***|0
 Design a rough textured and strong bot which will be compatible to both AC and DC supply,affordable and user friendly.It should be easily portable.
 
 ## List of constraints 
-1.The cost of the bot should not be more than Rs.5000.        
-2.The bot should weigh approximately 5 kg.       
-3.The dimensions should be 30cmX20cmX30cm.             
-4.The range of the bot's usage should be within the radius of 1m.
-5.The bot should be able to fix the nuts of 10mm diameter.
+1. The cost of the bot should not be more than Rs.5000.        
+2. The bot should weigh approximately 5 kg.       
+3. The dimensions should be 30cmX20cmX30cm.             
+4. The range of the bot's usage should be within the radius of 1m.
+5. The bot should be able to fix the nuts of 10mm diameter.
 
 ## PROBLEM DEFINITION Version 1.2                                                
 Design a strong and rough textured bot which is compatible to AC and DC supply.The bot should be affordable and should not cost more than Rs.5000/-.The size of the bot should be of dimension 30cmX20cmX30cm and should not weigh more than 5kg. The range of the bot should be within the radius of 1m and it should be user friendly.It should be easily portable.
