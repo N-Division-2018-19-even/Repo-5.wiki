@@ -7,6 +7,22 @@ NO|INPUT|OUTPUT|
 2.|AC or DC source|Mechanical energy| 
 3.|Data(Bluetooth signal)|Mechanical energy|
 
+## BLACK BOX:
+                                                                     
+![black box](https://user-images.githubusercontent.com/46950879/52571820-5de95900-2e3c-11e9-9787-cf2e0757e3f1.PNG)
+                                                        
+## FUNCTIONAL TREE:  
+                                                                                                               
+![functional tree](https://user-images.githubusercontent.com/46950879/52571848-72c5ec80-2e3c-11e9-814a-88a93cfdeb79.PNG)
+                                                                     
+## GLASS BOX:   
+                                                            
+![glass box](https://user-images.githubusercontent.com/46950879/52572610-33000480-2e3e-11e9-8413-457bd00a8e0a.PNG)
+                                     
+                                        
+                                     
 
-                                                    
-![black box](https://user-images.githubusercontent.com/46950879/52569011-4018f580-2e36-11e9-8a1d-2b8cbe416cbe.PNG)
+                                                                               
+
+
+                                                  
