@@ -5,7 +5,7 @@ NO|INPUT|OUTPUT|
 -|-|-                  
 1.|Nuts|Nuts|                        
 2.|AC or DC source|Mechanical energy| 
-3.|Data|Mechanical energy|
+3.|Data(Bluetooth signal)|Mechanical energy|
 
 
                                                     
