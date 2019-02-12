@@ -22,9 +22,10 @@ NO|INPUT|OUTPUT|
 ##User interaction - System behavior table
 
 1)MOVING
-User|Machine
+User|Machine|
 -|-
-|instruct the toy to move as per the requirememnts|(1)Accept the command.|
+|instruct the toy to move as per the requirememnts|Accept the command.|
+
 ||(2)move according to the instructions.|
  
                                                         
