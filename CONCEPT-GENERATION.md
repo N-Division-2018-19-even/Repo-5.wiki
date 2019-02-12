@@ -45,9 +45,10 @@ Instruct the bot to interact.| 1)Detect and notify the obstacles. 2)Notify when 
                                                                                                                
 ![functional tree](https://user-images.githubusercontent.com/46950879/52571848-72c5ec80-2e3c-11e9-814a-88a93cfdeb79.PNG)
                                                                      
-## GLASS BOX:   
-                                                            
-![glass box](https://user-images.githubusercontent.com/46950879/52572610-33000480-2e3e-11e9-8413-457bd00a8e0a.PNG)
+## GLASS BOX:                                     
+   
+ ![glass box](https://user-images.githubusercontent.com/46950879/52647943-a1f75f00-2f0b-11e9-9e84-d78c20bb40b0.PNG)
+                                                           
 
 ## Morphological Chart:
 Function|Mean-1|Mean-2|Mean-3|Mean-4
