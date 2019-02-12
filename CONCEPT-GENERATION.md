@@ -25,7 +25,9 @@ NO|INPUT|OUTPUT|
 
 User|Machine|
 -|-
-instruct the toy to move as per the requirememnts| 
+Instruct the bot to move as per the requirements.| 1)Read gestures given by the robot. 2)Move as per the given command.
+Instruct the bot to fit the nuts.| 1)Accept the command given by the user. 2)Pick and fix the nuts.
+Instruct the bot to interact.| 1)Delect and notify the obstacles. 2)Notify when work is done. 3)notify that 10 cycles  has been completed.
 
  
                                                         
