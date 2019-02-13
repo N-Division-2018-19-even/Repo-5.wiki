@@ -25,8 +25,8 @@ NO|INPUT|OUTPUT|
 
 User|Machine|
 -|-
-Instruct the bot to move as per the requirements.| 1)Read gestures given by the robot. 2)Move as per the given command.
-
+Instruct the bot to move as per the requirements.| 1)Read gestures given by the robot.    
+                                                 |  2)Move as per the given command.
 2)FITTING
 
 User|Machine|
