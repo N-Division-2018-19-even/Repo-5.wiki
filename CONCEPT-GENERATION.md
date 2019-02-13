@@ -54,7 +54,7 @@ Instruct the bot to interact.| 1)Detect and notify the obstacles. 2)Notify when 
 Function|Mean-1|Mean-2|Mean-3|Mean-4
 -|-|-|-|-
 Movement|Wheels|Belt drives|Chain drives|Hexapods
-Fixing nuts|Through Gesture|Using Fasteners| | 
+Fixing nuts|Through Gesture|Using Fasteners|Claw mechanism| 
 Interaction|different colored LED|Beeping Sound|Vibration|Different Ringtones
 Detecting Obstacles|SONAR|IR sensor|Manually|Laser scanner
                                      
