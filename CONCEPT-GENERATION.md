@@ -25,8 +25,8 @@ NO|INPUT|OUTPUT|
 
 User|Machine|
 -|-
-Instruct the bot to move as per the requirements.| 1)Read gestures given by the robot.    
-                                                 |  2)Move as per the given command.
+Instruct the bot to move as per the requirements.| 1)Read gestures given by the robot. 2)Move as per the given command.
+  
 2)FITTING
 
 User|Machine|
@@ -43,7 +43,8 @@ Instruct the bot to interact.| 1)Detect and notify the obstacles. 2)Notify when 
                                                         
 ## FUNCTIONAL TREE:  
                                                                                                                
-![functional tree](https://user-images.githubusercontent.com/46950879/52571848-72c5ec80-2e3c-11e9-814a-88a93cfdeb79.PNG)
+![f t 2](https://user-images.githubusercontent.com/46954941/52690312-44065e00-2f83-11e9-8028-e69a1e52439d.PNG)
+
                                                                      
 ## GLASS BOX:                                     
    
