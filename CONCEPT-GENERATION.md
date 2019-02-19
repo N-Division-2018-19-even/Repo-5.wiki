@@ -46,9 +46,8 @@ Instruct the bot to interact.
                                                         
 ## FUNCTIONAL TREE:  
                                                                                                                
-![f t 2](https://user-images.githubusercontent.com/46954941/52690312-44065e00-2f83-11e9-8028-e69a1e52439d.PNG)
-
-                                                                     
+![functional tree](https://user-images.githubusercontent.com/46950879/53035298-219ca500-349b-11e9-9a3b-1b7539d70b8a.png)
+                                                                                
 ## GLASS BOX:                                                         
                                       
 ![glass box](https://user-images.githubusercontent.com/46950879/53033271-b6e96a80-3496-11e9-883c-e722ec6683ed.PNG)
