@@ -51,7 +51,8 @@ Instruct the bot to interact.
                                                                      
 ## GLASS BOX:                                                         
                                       
-![glass box](https://user-images.githubusercontent.com/46950879/53033085-45a9b780-3496-11e9-8587-70ee57a6b357.PNG)
+![glass box](https://user-images.githubusercontent.com/46950879/53033271-b6e96a80-3496-11e9-883c-e722ec6683ed.PNG)
+
 
                                                            
 ## Morphological Chart:
