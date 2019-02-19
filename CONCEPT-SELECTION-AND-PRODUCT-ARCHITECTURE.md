@@ -3,6 +3,7 @@
 2. Strength
 3. Compatibility
 4. User friendly
+5. Mobile
 ## Assign weights for the stated Objectives:
 Objectives|Weightage
 -|-
