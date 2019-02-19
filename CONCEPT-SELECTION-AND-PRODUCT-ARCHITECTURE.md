@@ -1,4 +1,4 @@
-## prioritized Objectives:
+## Prioritized Objectives:
 1. Interaction
 2. Strength
 3. Compatibility
@@ -28,3 +28,46 @@ Price|7|Datum|--|0|+
 +SCORE||0|7|5|7
 -SCORE||0|29|7|27
 TOTAL||0|-22|-2|-20
+
+### The Best Concept Selected is **Design 1**.
+
+## Justifications:
+
+### Design 1:
+IT IS TAKEN AS THE DATUM.
+
+### Design 2:
+Objective|Score Given|Justification
+-|-|-
+Interaction
+Strength
+Compatibility
+User friendly
+Mobility
+Price
+### Design 3:
+Objective|Score Given|Justification
+-|-|-
+Interaction
+Strength
+Compatibility
+User friendly
+Mobility
+Price
+### Design 4:
+Objective|Score Given|Justification
+-|-|-
+Interaction
+Strength
+Compatibility
+User friendly
+Mobility
+Price
+
+## Identified Sub System List:
+SL No|Sub System Name
+-|-
+1|
+2|
+3|
+4|
