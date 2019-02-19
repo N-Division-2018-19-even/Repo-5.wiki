@@ -11,7 +11,7 @@ Questions|Answers|Category
 -|-|-
 1.What is the use of this bot?|It should be a rough textured industrial bot used to pick and place objects. |Objective
 2.Who are the users of the bot?|The users are skilled labors. |Objective
-3.What features are expected?|It should be able to pick and place objects.|Objective
+3.What features are expected?|It should be able to pick and place objects of any size.|Objective
 4.What can be the sources of supply of electricity?|It should be compatible with both AC and DC supply. |Objective
 5.What is its total expense?|Cost of the robot should be around Rs.5000/-|Constraints
 6.What should be the size of the bot?|Dimensions of the robot should be 30cmX20cmX30cm .|Constraints
