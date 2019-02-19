@@ -3,19 +3,22 @@
 2. Strength
 3. Compatibility
 4. User friendly
-5. Mobile
+5. Mobility
+
 ## Assign weights for the stated Objectives:
 Objectives|Weightage
 -|-
-Interaction|
-Strength
-Compatibility
-User friendly
+Interaction|9
+Strength|7
+Compatibility|6
+User friendly|5
+Mobility|5
 
 ## PUGH Chart
 Objectives|Weightage|Design 1|Design 2|Design 3|Design 4
 -|-|-|-|-|-
-Interaction|-|-|-|-|-
-Strength|-|-|-|-|-
-Compatibility|-|-|-|-|-
-User friendly|-|-|-|-|-
+Interaction|9|Datum|-|-|-
+Strength|7|Datum|-|-|-
+Compatibility|6|Datum|-|-|-
+User friendly|5|Datum|-|-|-
+Mobility|5|Datum|-|-|-
