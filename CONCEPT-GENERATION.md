@@ -49,9 +49,10 @@ Instruct the bot to interact.
 ![f t 2](https://user-images.githubusercontent.com/46954941/52690312-44065e00-2f83-11e9-8028-e69a1e52439d.PNG)
 
                                                                      
-## GLASS BOX:                                     
-   
- ![glassbox](https://user-images.githubusercontent.com/46950879/53032540-0333ab00-3495-11e9-8b4d-f5a85694e9b5.png)
+## GLASS BOX:                                                         
+                                      
+![glass box](https://user-images.githubusercontent.com/46950879/53033085-45a9b780-3496-11e9-8587-70ee57a6b357.PNG)
+
                                                            
 ## Morphological Chart:
 Function|Mean-1|Mean-2|Mean-3|Mean-4
