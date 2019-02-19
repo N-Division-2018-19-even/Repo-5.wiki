@@ -20,8 +20,11 @@ Price|7
 Objectives|Weightage|Design 1|Design 2|Design 3|Design 4
 -|-|-|-|-|-
 Interaction|9|Datum|0|0|0
-Strength|7|Datum|+|0|-
+Strength|7|Datum|+|-|-
 Compatibility|6|Datum|0|0|0
-User friendly|5|Datum|-|0|--
+User friendly|5|Datum|-|+|--
 Mobility|5|Datum|--|0|--
 Price|7|Datum|--|0|+
++SCORE||0|7|5|7
+-SCORE||0|29|7|27
+TOTAL||0|-22|-2|-20
