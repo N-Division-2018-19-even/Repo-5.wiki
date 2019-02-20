@@ -1,10 +1,10 @@
 # PROBLEM DEFINITION :
-Design a good looking,strong and rough textured bot controlled on the gestures shown by the user.The bot can be used by the mildly skilled  industrial workers.It should be compatible to both AC and DC supply.It should be able to pick and place bottles and pour water.The bot should be affordable that is it should not cost more than Rs.5000 so that even small scale industries could afford it and it should be an interactive bot with the users.The robot should not weigh more than 5kg and it's dimensions should be 30cmX20cmX30cm. The bot should be operable within a radius of 1m around the bot and should be mobile.The movements of the bot depends on the gestures given by the user.It should be user friendly.The robot should detect the obstacles in its path.The robot should notify the user as soon as the job is done. The robot should be handy and be easily portable for use.                                                                           
+Design a good looking,strong and rough textured bot controlled on the gestures shown by the user.The bot can be used by the mildly skilled  industrial workers.It should be compatible to both AC and DC supply.It should be able to pick and place bottles of 1 liter and pour water.The bot should be affordable that is it should not cost more than Rs.5000 so that even small scale industries could afford it and it should be an interactive bot with the users.The robot should not weigh more than 5kg and it's dimensions should be 30cmX20cmX30cm. The bot should be operable within a radius of 1m around the bot and should be mobile.The movements of the bot depends on the gestures given by the user.It should be user friendly.The robot should detect the obstacles in its path.The robot should notify the user as soon as the job is done. The robot should be handy and be easily portable for use.                                                                           
 
 ## List of  main Functions                                                     
 1.The bot should be able to move as per the gestures given by the user.                                         
 2.The bot should detect obstacles in it's path.                                                   
-3.The bot should be able to pick and place bottle of any size and pour water.                                        
+3.The bot should be able to pick and place bottle of one liter and pour water.                                        
 4.The bot should indicate the number of bottle placed.                            
 5.The bot should should indicate the completion of work.                                   
 ## List of inputs and outputs:                              
@@ -52,7 +52,8 @@ Instruct the bot to interact.
 
                                                                                 
 ## GLASS BOX:                                                         
-![glass box](https://user-images.githubusercontent.com/46950879/53082266-7e8f6e00-3522-11e9-99e7-f9cb23c79c3a.PNG)                                      
+![glass box](https://user-images.githubusercontent.com/46950879/53082506-fc537980-3522-11e9-9d01-3b3fd3a911e5.PNG)
+                           
 
 
                                                            
