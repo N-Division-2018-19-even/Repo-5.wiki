@@ -35,7 +35,7 @@ Instruct the bot to pick the bottle.| 1)Accept the command given by the user. 2)
 Instruct the bot to place the bottle at targeted place.|1)Accept the command given by the user. 2)Place and bottle.
 Instruct to pour the water.|1)Accept the command to pour water.2)Pour water.
                                                                         
-3)INTERACTING 
+3)NOTIFICATION 
 
 User|Machine|
 -|-
