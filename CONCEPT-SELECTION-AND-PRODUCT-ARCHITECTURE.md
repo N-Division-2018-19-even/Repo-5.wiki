@@ -20,14 +20,14 @@ Price|7
 Objectives|Weightage|Design 1|Design 2|Design 3|Design 4
 -|-|-|-|-|-
 Interaction|9|++|-|Datum|
-Strength|7|++|+|Datum|
+Strength|7|+|++|Datum|
 Compatibility|6|0|0|Datum|
 User friendly|5|-|--|Datum|
-Mobility|5|+|-|Datum|
+Mobility|5|+|--|Datum|
 Price|7|-|+|Datum|
-+SCORE||37|24|0|
--SCORE||13|14|0|
-TOTAL||24|10|0|
++SCORE||30|31|0|
+-SCORE||13|19|0|
+TOTAL||17|13|0|
 
 ### The Best Concept Selected is **Design 1**.
 
@@ -36,25 +36,25 @@ TOTAL||24|10|0|
 ### Design 1:
 Objective|Score Given|Justification
 -|-|-
-Interaction
-Strength
-Compatibility
-User friendly
-Mobility
-Price|
+Interaction|18|The interactions of the gestures with the components would be easier due to proper connections. 
+Strength|7|
+Compatibility|0|It works on both DC and AC supply as the datum.
+User friendly|-5|Since there is the usage of some complex and heavy materials it is a bit less user friendly.
+Mobility|5|Since belt drives are used the turning radius will be more,the bot would move easily without any imbalance. 
+Price|-7|The sub-components used are costly but are feasible. 
 
 ### Design 2:
 Objective|Score Given|Justification
 -|-|-
-Interaction
-Strength
-Compatibility
-User friendly
-Mobility
-Price|
+Interaction|-9|Due to the usage of the screw it is a bit difficult to interact. 
+Strength|14|Since we use screw the torque developed will be more due to which the bot can lift heavy objects.
+Compatibility|0|It works on both DC and AC supply.
+User friendly|-10|Screw used is not flexible.The degree of freedom is less.
+Mobility|-10|Since wheels are used the turning radius would be a bit less.
+Price|7|The equipment's used in the making of the design are less. 
 ### Design 3:
 
-IT IS TAKEN AS DATUM
+IT IS TAKEN AS DATUM.
 
 ### Design 4:
 Objective|Score Given|Justification
