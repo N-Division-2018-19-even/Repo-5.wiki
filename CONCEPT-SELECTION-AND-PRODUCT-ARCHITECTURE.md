@@ -34,7 +34,14 @@ TOTAL||24|10|0|
 ## Justifications:
 
 ### Design 1:
-IT IS TAKEN AS THE DATUM.
+Objective|Score Given|Justification
+-|-|-
+Interaction
+Strength
+Compatibility
+User friendly
+Mobility
+Price|
 
 ### Design 2:
 Objective|Score Given|Justification
@@ -44,16 +51,11 @@ Strength
 Compatibility
 User friendly
 Mobility
-Price
+Price|
 ### Design 3:
-Objective|Score Given|Justification
--|-|-
-Interaction
-Strength
-Compatibility
-User friendly
-Mobility
-Price
+
+IT IS TAKEN AS DATUM
+
 ### Design 4:
 Objective|Score Given|Justification
 -|-|-
