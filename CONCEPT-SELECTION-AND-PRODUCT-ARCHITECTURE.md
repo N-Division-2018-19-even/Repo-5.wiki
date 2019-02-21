@@ -69,11 +69,41 @@ Price
 ## Identified Sub System List:
 SL No|Sub System Name
 -|-
-1|
-2|
-3|
-4|
+1| Gesture sensor controller
+2| Movement of bot
+3| Pick and place the bottle
+4| Obstacle detection
 
 ## Interaction Details:
 
 Sub System 1:
+-|Sub System 2|Sub System 3|Sub System 4
+-|-|-|-
+Material interaction|
+Energy interaction|
+Data interaction|
+Spatial interaction|
+
+Sub System 2:
+-|Sub System 1|Sub System 3|Sub System 4
+-|-|-|-
+Material interaction|
+Energy interaction|
+Data interaction|
+Spatial interaction|
+
+Sub System 3:
+-|Sub System 1|Sub System 2|Sub System 4
+-|-|-|-
+Material interaction|
+Energy interaction|
+Data interaction|
+Spatial interaction|
+
+Sub System 4:
+-|Sub System 1|Sub System 2|Sub System 3
+-|-|-|-
+Material interaction|
+Energy interaction|
+Data interaction|
+Spatial interaction|
