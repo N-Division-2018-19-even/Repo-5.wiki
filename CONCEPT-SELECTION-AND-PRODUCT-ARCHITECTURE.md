@@ -101,8 +101,8 @@ Data interaction|
 Spatial interaction|
 
 Sub System 4:
--|Sub System 1|Sub System 2|Sub System 3
--|-|-|-
+-|Sub System 1|Sub System 2|Sub System 3                                                      
+-|-|-|-                                                                    
 Material interaction|
 Energy interaction|
 Data interaction|
