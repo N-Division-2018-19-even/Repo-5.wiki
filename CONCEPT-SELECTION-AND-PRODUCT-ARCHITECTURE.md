@@ -78,27 +78,30 @@ SL No|Sub System Name
 
 ## Interaction Details:
 
-# Sub System 1:
+### Sub System 1:
+
 -|Sub System 2|Sub System 3
--|-|-|-
+-|-|-
 Material interaction|0|0
 Energy interaction|1|1
 Data interaction|1|1
 Spatial interaction|1|0
 
-# Sub System 2:
+
+### Sub System 2:
+
 -|Sub System 1|Sub System 3
--|-|-|-
+-|-|-
 Material interaction|0|0
 Energy interaction|1|1
 Data interaction|1|1
 Spatial interaction|1|1
 
-# Sub System 3:
+### Sub System 3:
+
 -|Sub System 1|Sub System 2
--|-|-|-
+-|-|-
 Material interaction|0|0
 Energy interaction|1|1
 Data interaction|1|1
 Spatial interaction|0|1
-
