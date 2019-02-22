@@ -64,4 +64,13 @@ Movement|Wheels|Belt drives|Chain drives|Hexapods
 Interaction|different colored LED|Beeping Sound|Vibration|Different Ringtones
 Detecting Obstacles|SONAR|IR sensor|Manually|Laser scanner
 Accepting the signal|Wi-Fi|Bluetooth|RF Module|Zigbee
+
+1.Design idea 1:
                                      
+![img_20190221_231327](https://user-images.githubusercontent.com/46950879/53215939-e22baf80-3678-11e9-8ce0-a04c20e84f8b.jpg)
+                                                                      
+2.Design idea 2.
+![img_20190221_231358](https://user-images.githubusercontent.com/46950879/53215972-012a4180-3679-11e9-81fd-f51d9ae288b5.jpg)
+
+3.Design idea 3:
+![img_20190221_231342](https://user-images.githubusercontent.com/46950879/53215986-1010f400-3679-11e9-9737-5ab5eb40548a.jpg)
