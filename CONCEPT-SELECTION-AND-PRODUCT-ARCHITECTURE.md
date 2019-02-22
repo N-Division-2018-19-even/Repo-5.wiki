@@ -72,7 +72,7 @@ SL No|Sub System Name
 1| Reading the gestures
 2| Movement of bot
 3| Pick and place the bottle
-4| Obstacle detection
+4| Notification
 
 ## Interaction Details:
 
@@ -87,23 +87,23 @@ Spatial interaction|1|1|0
 # Sub System 2:
 -|Sub System 1|Sub System 3|Sub System 4
 -|-|-|-
-Material interaction|
-Energy interaction|
-Data interaction|
-Spatial interaction|
+Material interaction|0|1|0|
+Energy interaction|1|1|0
+Data interaction|1|1|1
+Spatial interaction|1|0|0
 
 # Sub System 3:
 -|Sub System 1|Sub System 2|Sub System 4
 -|-|-|-
-Material interaction|
-Energy interaction|
-Data interaction|
-Spatial interaction|
+Material interaction|0|1|0
+Energy interaction|1|1|1
+Data interaction|1|1|1
+Spatial interaction|1|0|1
 
 # Sub System 4:
 -|Sub System 1|Sub System 2|Sub System 3                                                      
 -|-|-|-                                                                    
-Material interaction|
-Energy interaction|
-Data interaction|
-Spatial interaction|
+Material interaction|0|0|0
+Energy interaction|1|0|1
+Data interaction|0|1|1
+Spatial interaction|0|0|1
