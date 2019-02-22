@@ -61,7 +61,6 @@ Instruct the bot to interact.
 Function|Mean-1|Mean-2|Mean-3|Mean-4
 -|-|-|-|-
 Movement|Wheels|Belt drives|Chain drives|Hexapods
-pick and place|Through Gesture|Using Fasteners|Claw mechanism| 
 Interaction|different colored LED|Beeping Sound|Vibration|Different Ringtones
 Detecting Obstacles|SONAR|IR sensor|Manually|Laser scanner
 Accepting the signal|Wi-Fi|Bluetooth|RF Module|Zigbee
