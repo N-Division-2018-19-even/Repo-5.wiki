@@ -71,6 +71,10 @@ Price
 ## Functional Tree vs Component Hierarchy 
 ![capture12](https://user-images.githubusercontent.com/46950879/53219219-2fae1980-3685-11e9-849a-bc6663e69ae7.PNG)
 
+
+![glass box](https://user-images.githubusercontent.com/46950879/53082506-fc537980-3522-11e9-9d01-3b3fd3a911e5.PNG)
+                           
+
 ## Identified Sub System List:
 SL No|Sub System Name
 -|-
