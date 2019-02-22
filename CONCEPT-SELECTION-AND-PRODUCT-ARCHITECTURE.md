@@ -71,37 +71,27 @@ Price
 ## Identified Sub System List:
 SL No|Sub System Name
 -|-
-1| Gestures sensing unit
-2| Moving unit
-3| Notifying unit
+1| Bot movement
+2| Arm movement
 
 
 ## Interaction Details:
 
 ### Sub System 1:
 
--|Sub System 2|Sub System 3
--|-|-
-Material interaction|0|0
-Energy interaction|1|1
-Data interaction|1|1
-Spatial interaction|1|0
+-|Sub System 2
+-|-
+Material interaction|1
+Energy interaction|1
+Data interaction|1
+Spatial interaction|1
 
 
 ### Sub System 2:
 
--|Sub System 1|Sub System 3
--|-|-
-Material interaction|0|0
-Energy interaction|1|1
-Data interaction|1|1
-Spatial interaction|1|1
-
-### Sub System 3:
-
--|Sub System 1|Sub System 2
--|-|-
-Material interaction|0|0
-Energy interaction|1|1
-Data interaction|1|1
-Spatial interaction|0|1
+-|Sub System 1
+-|-
+Material interaction|1
+Energy interaction|1
+Data interaction|1
+Spatial interaction|1
