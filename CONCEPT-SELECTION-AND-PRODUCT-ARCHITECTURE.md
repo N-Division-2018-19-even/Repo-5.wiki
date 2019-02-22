@@ -29,7 +29,9 @@ Price|7|-|+|Datum|
 -SCORE||13|19|0|
 TOTAL||17|13|0|
 
-### The Best Concept Selected is **Design 1**.
+### The Best Concept Selected is **Design 1**.                    
+![img_20190221_231327](https://user-images.githubusercontent.com/46950879/53217541-5583f000-367e-11e9-853c-686ff141c690.jpg)
+
 
 ## Justifications:
 
