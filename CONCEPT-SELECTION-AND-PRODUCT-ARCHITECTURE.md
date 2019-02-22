@@ -68,6 +68,9 @@ User friendly
 Mobility
 Price
 
+## Functional Tree vs Component Hierarchy 
+![capture12](https://user-images.githubusercontent.com/46950879/53219219-2fae1980-3685-11e9-849a-bc6663e69ae7.PNG)
+
 ## Identified Sub System List:
 SL No|Sub System Name
 -|-
