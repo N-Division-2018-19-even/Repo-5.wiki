@@ -79,10 +79,10 @@ SL No|Sub System Name
 # Sub System 1:
 -|Sub System 2|Sub System 3|Sub System 4
 -|-|-|-
-Material interaction|
-Energy interaction|
-Data interaction|
-Spatial interaction|
+Material interaction|0|0|0|
+Energy interaction|1|1|1|
+Data interaction|1|1|0
+Spatial interaction|1|1|0
 
 # Sub System 2:
 -|Sub System 1|Sub System 3|Sub System 4
