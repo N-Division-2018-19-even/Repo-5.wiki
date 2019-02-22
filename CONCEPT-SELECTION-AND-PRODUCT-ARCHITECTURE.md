@@ -69,7 +69,7 @@ Price
 ## Identified Sub System List:
 SL No|Sub System Name
 -|-
-1| Gesture sensor controller
+1| Reading the gestures
 2| Movement of bot
 3| Pick and place the bottle
 4| Obstacle detection
