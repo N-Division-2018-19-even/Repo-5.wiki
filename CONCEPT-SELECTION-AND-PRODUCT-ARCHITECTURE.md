@@ -81,17 +81,16 @@ SL No|Sub System Name
 
 -|Sub System 2
 -|-
-Material interaction|1
+Material interaction|0
 Energy interaction|1
 Data interaction|1
 Spatial interaction|1
-
 
 ### Sub System 2:
 
 -|Sub System 1
 -|-
-Material interaction|1
+Material interaction|0
 Energy interaction|1
 Data interaction|1
 Spatial interaction|1
