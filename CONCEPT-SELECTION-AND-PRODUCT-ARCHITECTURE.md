@@ -37,7 +37,7 @@ TOTAL||17|13|0|
 Objective|Score Given|Justification
 -|-|-
 Interaction|18|The interactions of the gestures with the components would be easier due to proper connections. 
-Strength|7|
+Strength|7|The making of the bot sturdy enough but the shaft which will be lifting the bottle is quite vulnerable.
 Compatibility|0|It works on both DC and AC supply as the datum.
 User friendly|-5|Since there is the usage of some complex and heavy materials it is a bit less user friendly.
 Mobility|5|Since belt drives are used the turning radius will be more,the bot would move easily without any imbalance. 
