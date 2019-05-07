@@ -40,7 +40,7 @@ Objective|Score Given|Justification
 -|-|-
 Interaction|18|The interactions of the gestures with the components would be easier due to proper connections. 
 Strength|7|The making of the bot sturdy enough but the shaft which will be lifting the bottle is quite vulnerable.
-Compatibility|0|It works on both DC and AC supply as the datum.
+Compatibility|0|It works on DC as the datum.
 User friendly|-5|Since there is the usage of some complex and heavy materials it is a bit less user friendly.
 Mobility|5|Since belt drives are used the turning radius will be more,the bot would move easily without any imbalance. 
 Price|-7|The sub-components used are costly but are feasible. 
@@ -50,23 +50,13 @@ Objective|Score Given|Justification
 -|-|-
 Interaction|-9|Due to the usage of the screw it is a bit difficult to interact. 
 Strength|14|Since we use screw the torque developed will be more due to which the bot can lift heavy objects.
-Compatibility|0|It works on both DC and AC supply.
+Compatibility|0|It works on DC supply.
 User friendly|-10|Screw used is not flexible.The degree of freedom is less.
 Mobility|-10|Since wheels are used the turning radius would be a bit less.
 Price|7|The equipment's used in the making of the design are less. 
 ### Design 3:
 
 IT IS TAKEN AS DATUM.
-
-### Design 4:
-Objective|Score Given|Justification
--|-|-
-Interaction
-Strength
-Compatibility
-User friendly
-Mobility
-Price
 
 ## Functional Tree vs Component Hierarchy 
 ![capture12](https://user-images.githubusercontent.com/46950879/53219219-2fae1980-3685-11e9-849a-bc6663e69ae7.PNG)
