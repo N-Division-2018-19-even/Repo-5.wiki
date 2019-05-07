@@ -53,7 +53,7 @@ User friendly| 0|0|0|***|0
 5. The bot should be portable.
 
 ## PROBLEM DEFINITION Version 1.1                                   
-Design a rough textured and strong bot which will be compatible to both AC and DC supply,affordable and user friendly.It should be easily portable.
+Design a rough textured and strong bot which will be compatible to DC supply,affordable and user friendly.It should be easily portable.
 
 ## List of constraints 
 1. The cost of the bot should not be more than Rs.5000.        
@@ -62,7 +62,7 @@ Design a rough textured and strong bot which will be compatible to both AC and D
 4. The range of the bot's usage should be within the radius of 1m.
 
 ## PROBLEM DEFINITION Version 1.2                                                
-Design a strong and rough textured bot which  should be able to pick and place objects,should pick and place bottle,pour water and is compatible to AC and DC supply.The bot should be affordable and should not cost more than Rs.5000/-.The size of the bot should be of dimension 30cmX20cmX30cm and should not weigh more than 5kg. The range of the bot should be within the radius of 1m and it should be user friendly.It should be easily portable.
+Design a strong and rough textured bot which  should be able to pick and place objects,should pick and place bottle,pour water and is compatible to DC supply.The bot should be affordable and should not cost more than Rs.5000/-.The size of the bot should be of dimension 30cmX20cmX30cm and should not weigh more than 5kg. The range of the bot should be within the radius of 1m and it should be user friendly.It should be easily portable.
 
 ## List of Functions
 1. The bot should be able to move as per the gestures given by the user.
