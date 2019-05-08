@@ -54,7 +54,8 @@
 
 
 6.Bill of materials
-|Sl no.|Part|Description|Quantity|Fabrication if needed
+
+Sl no.|Part|Description|Quantity|Fabrication if needed
 1. |Acrylic sheet | 4mm thickness|6cm *6cm|laser cutting
 2. |DC motor| 10 rpm|1|-
 3. |Servo motor ||1|-
