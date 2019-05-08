@@ -50,6 +50,7 @@ Sl no.|Part|Description|Quantity|Fabrication if needed
 Fabrication plan: Laser cutting of acrylic sheet for the chassis.
 
 Fabrication of the subsystem
+![IMG-20190508-WA0014](https://user-images.githubusercontent.com/46950879/57361748-b9588800-719a-11e9-82df-75b0ca6add02.jpg)
 
 
 Programming Code
@@ -110,6 +111,7 @@ Sl no.|Part|Description|Quantity|Fabrication if needed
 ## TASK
 Fabrication plan: Laser cutting of acrylic sheet for the claw.
 Fabrication of the subsystem
+![IMG-20190508-WA0013](https://user-images.githubusercontent.com/46950879/57361773-cd9c8500-719a-11e9-8234-5493dcd03ea2.jpg)
 
 
 Programming Code
