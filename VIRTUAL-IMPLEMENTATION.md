@@ -8,6 +8,7 @@
 ![](https://user-images.githubusercontent.com/46954941/57350012-fb250680-7179-11e9-8607-e4f2bfbe4f91.jpg)
 
 2.Electronic circuit diagram
+![Screenshot (2)](https://user-images.githubusercontent.com/46950879/57355432-aa1e0e00-718b-11e9-8c3d-1939415d33d7.png)
 
 3.flowchart 
 
@@ -36,7 +37,8 @@ Sl no.|Part|Description|Quantity|Fabrication if needed
 ![2](https://user-images.githubusercontent.com/46954941/57354081-20207600-7188-11e9-9cda-769b4fbeb582.PNG)
 
 3.Electronic Circuit Diagram          
- 
+ ![Screenshot (2)](https://user-images.githubusercontent.com/46950879/57355432-aa1e0e00-718b-11e9-8c3d-1939415d33d7.png)
+
 4.Bill of materials                                              
 Sl no.|Part|Description|Quantity|Fabrication if needed                       
 -|-|-|-|-                                  
