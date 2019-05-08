@@ -47,6 +47,7 @@ Sl no.|Part|Description|Quantity|Fabrication if needed
 3.Acrylic sheet
 ## TASK
 Fabrication plan: Laser cutting of acrylic sheet for the chassis.
+
 Fabrication of the subsystem
 
 
@@ -80,6 +81,9 @@ Programming Code
 
 
 5. Flowchart
+![1](https://user-images.githubusercontent.com/46954941/57354069-16970e00-7188-11e9-9356-93f8cd656b0b.PNG)          
+
+![2](https://user-images.githubusercontent.com/46954941/57354081-20207600-7188-11e9-9cda-769b4fbeb582.PNG)
 
 
 6.Bill of materials
