@@ -36,6 +36,22 @@ Sl no.|Part|Description|Quantity|Fabrication if needed
 3.|Motor driver|-|2|-
 4.|Wheels|7cm|4|fixing
 5.|Aluminium C channel|20 cm length|2|fixing
+6.|Nuts and Bolts|M3 bolt 20mm|-
+
+### SPRINT 2 - BUILDING PHASE
+## INPUT
+1.Electricity
+
+2.Programming
+
+3.Acrylic sheet
+## TASK
+Fabrication plan: Laser cutting of acrylic sheet for the chassis.
+Fabrication of the subsystem
+
+
+Programming Code
+ 
 
  # SPRINT 2 
 
