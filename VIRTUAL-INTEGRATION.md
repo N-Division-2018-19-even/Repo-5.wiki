@@ -17,3 +17,11 @@ Sl no.|Part|Description|Quantity|Fabrication if needed
 4.|Wheels|7cm|4|fixing
 5.|Aluminium C channel|20 cm length|2|fixing
 6.|Nuts and Bolts|M3 bolt 20mm|-
+7.|Acrylic sheet|4mm thickness|6cm *6cm|laser cutting
+8.|DC motor|10 rpm|1|-|
+9.|Servo motor ||1|-|
+10.|2 channel relay|5V dual channel relay|1|-
+11.| motor clamps|-|3|fixing
+12.| Steel bar |8 inches|1|drilling and fixing
+13.|Ball bearings|8cm inner diameter|2|-
+14.|Gears|25 tooth|2|fixing
