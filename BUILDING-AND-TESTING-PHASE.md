@@ -1,4 +1,5 @@
-## SPRINT 1 PLANNING PHASE
+# SPRINT 1 
+## PLANNING PHASE
 ### INPUT
 1.Power(Battery)
 
@@ -21,12 +22,15 @@
 
 4.flowchart 
 
+![](https://user-images.githubusercontent.com/46954941/57350726-d0887d00-717c-11e9-8235-72a4318f85f8.PNG)
 
+![](https://user-images.githubusercontent.com/46954941/57350728-d2524080-717c-11e9-98b5-1d57df871da3.PNG)
 
 
 5.Bill of materials 
 
-## SPRINT 2 PLANNING PHASE 
+ # SPRINT 2 
+## PLANNING PHASE 
 
 ### INPUT
 1.Power(Battery)
