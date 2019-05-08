@@ -3,6 +3,8 @@
 ![IMG-20190503-WA0003](https://user-images.githubusercontent.com/46950879/57355407-91155d00-718b-11e9-8b74-41174249aef3.jpg)
 
 ## Flowchart of entire system
+![final transmit](https://user-images.githubusercontent.com/46950879/57361645-82827200-719a-11e9-96b2-025d43d387df.PNG)
+![final receive](https://user-images.githubusercontent.com/46950879/57361654-8615f900-719a-11e9-9e8f-600991223d0c.PNG)
 
 ## Circuit diagram of entire system
 ![Screenshot (2)](https://user-images.githubusercontent.com/46950879/57355432-aa1e0e00-718b-11e9-8c3d-1939415d33d7.png)
