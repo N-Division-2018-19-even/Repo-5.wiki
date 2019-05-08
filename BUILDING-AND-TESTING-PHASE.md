@@ -73,7 +73,9 @@ Sl no.|Part|Description|Quantity|Fabrication if needed
 ### SPRINT 2 - BUILDING PHASE
 ## INPUT
 1.Electricity
+
 2.Programming
+
 3.Acrylic sheet
 ## TASK
 Fabrication plan: Laser cutting of acrylic sheet for the claw.
