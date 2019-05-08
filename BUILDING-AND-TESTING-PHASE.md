@@ -19,6 +19,7 @@
 ![](https://user-images.githubusercontent.com/46954941/57350012-fb250680-7179-11e9-8607-e4f2bfbe4f91.jpg)
 
 3.Electronic circuit diagram
+![Screenshot (2)](https://user-images.githubusercontent.com/46950879/57355432-aa1e0e00-718b-11e9-8c3d-1939415d33d7.png)
 
 4.flowchart 
 
