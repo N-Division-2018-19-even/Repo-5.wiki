@@ -20,7 +20,7 @@ Questions|Answers|Category
 9.what should be the weight of the bot?|Bot should weigh around 4 kg. |Constraints
 10.How should the robot interact with the user?|It should work by sensing the gestures given by the user |Function
 11.Should the bot be stationary or mobile?|The bot should be free to move around. |Function                          
-12.How should the bot notify its functions?|It should indicate.|Function
+
 
 ## Requirements as per survey
 Observation and from Lit.Survey|Requirements
@@ -67,8 +67,7 @@ Design a strong and rough textured bot which  should be able to pick and place o
 ## List of Functions
 1. The bot should be able to move as per the gestures given by the user.
 2. The bot should be able to pick and place objects and pour water out of bottle.
-3. The bot should detect obstacles in it's path.                                      
 
 
 ## PROBLEM DEFINITION Version 1.3
- Design a good looking,strong and rough textured bot controlled on the gestures shown by the user.The bot can be used by the mildly skilled  industrial workers.It should be compatible to DC supply.It should be able to pick and place bottles and pour water.The bot should be affordable that is it should not cost more than Rs.5000 so that even small scale industries could afford it and it should be an interactive bot with the users.The robot should not weigh more than 5kg and it's dimensions should be 30cmX20cmX30cm. The bot should be operable within a radius of 1m around the bot and should be mobile.The movements of the bot depends on the gestures given by the user.It should be user friendly.The robot should detect the obstacles in its path. The robot should be handy and be easily portable for use.
+ Design a good looking,strong and rough textured bot controlled on the gestures shown by the user.The bot can be used by the mildly skilled  industrial workers.It should be compatible to DC supply.It should be able to pick and place bottles and pour water.The bot should be affordable that is it should not cost more than Rs.5000 so that even small scale industries could afford it and it should be an interactive bot with the users.The robot should not weigh more than 5kg and it's dimensions should be 30cmX20cmX30cm. The bot should be operable within a radius of 1m around the bot and should be mobile.The movements of the bot depends on the gestures given by the user. The robot should be handy and be easily portable for use.
