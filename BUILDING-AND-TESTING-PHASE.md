@@ -29,7 +29,16 @@
 
 5.Bill of materials 
 
+Sl no.|Part|Description|Quantity|Fabrication if needed
+-|-|-|-|-
+1.|Acrylic sheet|6mm thickness(20*20)|2|laser cutting
+2.|DC motor|60 rpm|4|-|
+3.|Motor driver|-|2|-
+4.|Wheels|7cm|4|fixing
+5.|Aluminium C channel|20 cm length|2|fixing
+
  # SPRINT 2 
+
 ## PLANNING PHASE 
 
 ### INPUT
