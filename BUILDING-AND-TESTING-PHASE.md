@@ -1,15 +1,73 @@
-## SPRINT 1 BUILDING PHASE 
-### Sub system name:Bot Movement
-.Fabrication plan:                                                    
-.Interaction Aspect Details:                                          
-.Built sub system photo:                                            
-## SPRINT 1 TESTING PHASE   
-.Functionally test report:                                     
+## SPRINT 1 PLANNING PHASE
+### INPUT
+1.Power(Battery)
 
-## SPRINT 2 BUILDING PHASE 
-### Sub system name:Arm Movement
-.Fabrication plan:                                                    
-.Interaction Aspect Details:                                          
-.Built sub system photo:                                            
-## SPRINT 2 TESTING PHASE   
-.Functionally test report:                                     
+2.Material(Metal sheet)
+
+3.Data(Programming)
+
+## TASKS
+1.Major subsystem is the movement of the bot.
+
+2.It is controlled through app.
+## OUTPUT
+1.The bot moves in four directions forward,backward,left,right.
+
+2.3-D model of the subsystem.
+
+![](https://user-images.githubusercontent.com/46954941/57350012-fb250680-7179-11e9-8607-e4f2bfbe4f91.jpg)
+
+## SPRINT 2 PLANNING PHASE 
+
+### INPUT
+1.Power(Battery)
+
+2.Material(Metal sheet)
+
+3.Data(Programming)
+### TASKS
+1.Major subsystem is rotating (Water bottle).
+
+2.It is controlled by an app.
+
+3.Test plan is picking the bottle and pour water by rotating it.
+## OUTPUT
+1.Bottle should be picked and rotated.
+
+2.Water is poured in an container.
+3.3-D model of the subsystem.
+
+
+4.Electronic circuit diagram
+
+
+5. Flowchat
+
+
+6.Bill of materials
+Sl no.|Part|Description|Quantity|Fabrication if needed
+1. |Acrylic sheet | 4mm thickness|6cm *6cm|laser cutting
+2. |DC motor| 10 rpm|1|-
+3. |Servo motor ||1|-
+4. |2 channel relay|5V dual channel relay|1|-
+5. | motor clamps|-|3|fixing
+6. | Steel bar |8 inches|1|drilling and fixing
+7. |Ball bearings|8cm inner diameter|2|-
+8. |Gears|25 tooth|2|fixing
+### SPRINT 1 - BUILDING PHASE
+## INPUT
+1.Electricity
+2.Programming
+3.Acrylic sheet
+## TASK
+Fabrication plan: Laser cutting of acrylic sheet for the claw.
+Fabrication of the subsystem
+
+
+Programming Code
+ 
+
+
+## TESTING PHASE
+Lifting and rotating result:The claw is able to pick and rotate.
+
